@@ -1,31 +1,31 @@
 # Requirements & Design Document
 
 ## Introduction
-- [General System Description](#general-system-description)
-- [System Context](#system-context)
-- [Assumptions](#assumptions)
-- [Constraints](#constraints)
+- General System Description
+- System Context
+- Assumptions
+- Constraints
 
 ## Software Requirements
-- [Functional requirements](#functional-requirements)
-- [Non-functional requirements](#non-functional-requirements)
-  - [Security](#security)
-  - [Availability and reliability](#availability-and-reliability)
-  - [Recoverability](#recoverability)
-  - [Business Continuity](#business-continuity)
-  - [Cost management](#cost-management)
-  - [System maintenance and support](#system-maintenance-and-support)
+- Functional requirements
+- Non-functional requirements
+  - Security
+  - Availability and reliability
+  - Recoverability
+  - Business Continuity
+  - Cost management
+  - System maintenance and support
 
 ## Software Modelling
-- [Use Case and Sequential model](#use-case-and-sequential-model)
-- [Entity relationship diagram](#entity-relationship-diagram)
-- [Data flow diagram](#data-flow-diagram)
+- Use Case and Sequential model
+- Entity relationship diagram
+- Data flow diagram
 
 ## Design
-- [Infrastructure Architecture design](#infrastructure-architecture-design)
-- [GUI mockups](#gui-mockups)
-- [Environments design](#environments-design)
-- [Release strategy](#release-strategy)
+- Infrastructure Architecture design
+- GUI mockups
+- Environments design
+- Release strategy
 
 ## Software Quality Assurance (SQA)
-- [Test plan](#test-plan)
+- Test plan
