@@ -1,5 +1,5 @@
 ## Introduction
-IE Bank Corp is a bank primarily used by students within the IE university community, which is a web-based basic bank account management system that needs improvement. The goal is to enhance and upgrade the system to better meet user needs while supporting key business objectives. This project will focus on both the frontend platform, where the user will interact, and the backend, API and database interactions. The aim of this project is to include new features, requested by the business analyst, within this web application and subsequently deploy this application, improving both frontend and backend components, while ensuring smooth integration with the existing infrastructure.
+IE Bank Corp is a bank primarily used by students within the IE university community, which is a web-based basic bank account management system that needs improvement. The goal is to enhance and upgrade the system to better meet user needs while supporting key business objectives. This project will focus on both the frontend platform, where the user will interact, and the backend. The aim of this project is to include new features, requested by the business analyst, within this web application and subsequently deploy this application, improving both frontend and backend components, while ensuring smooth integration with the existing infrastructure.
 
 The key features that are necessary to upgrade and apply to the web application, to improve the use and capability of the application, are as follows:
 - To implement a homepage that is displayed when users access the root URL.
@@ -9,11 +9,15 @@ The key features that are necessary to upgrade and apply to the web application,
 Another key aspect of the project is the involvement of various stakeholders. Identifying these stakeholders is crucial, as it will shape how software managers and developers collaborate with both the business consultants and the IT director to ensure the project aligns with business objectives and technical requirements. The IT Director is in charge of overseeing the project and making sure that technical goals are met; developers are in charge of implementing new functionality and taking care of technical debt; end users—mainly students at IE University—interact with the enhanced features; and QA/testers ensure the system is functioning properly and meets quality standards prior to deployment.
 
 ## Software context
+
+IE Corp Bank is currently using a web-based application to handle very basic inputs from users regarding bank management systems. However, as this is a university bank management system, the architecture must be updated to meet both security and scalability, which are extremely important factors for the environment. During the initial phase, there will be a limited number of users, around 100; however, the full extent of this application should sustain around 5,000 users, which can be scaled quickly using Azure.
+
+The backend and the frontend must work seamlessly to create a full-stack web application. The backend will be structured using Flask, along with Azure application insights. Azure Bicep, specifically an Infrastructure-as-Code tool, allows access to the platform to manage the SQL database schema and the API endpoints. 
+
+The frontend will be built using **Vue.js version 2**, a common JavaScript framework for deployment, and is well-suited for the changes required by this project. Finally, the **GitHub workflow** will be used to streamline development and ensure version control, collaboration, and User Acceptance Testing (UAT), which is a critical part of testing. All of this will help ensure secure maintenance and a well-rounded development environment, ensuring a successful web development process.
+
 <!-- TODO: Provide a Product Description.
 
-- Describe why the software (or upgrade) is being developed,  
-- List the most important features and capabilities,  
-- What is the software project intended to accomplish (objectives) 
 
 This section should also summarize the decision to develop software of a particular type. 
 For some software types, certain sections are not applicable
