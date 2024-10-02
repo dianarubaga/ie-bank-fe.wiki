@@ -8,7 +8,7 @@ The key features that are necessary to upgrade and apply to the web application,
 
 Another key aspect of the project is the involvement of various stakeholders. Identifying these stakeholders is crucial, as it will shape how software managers and developers collaborate with both the business consultants and the IT director to ensure the project aligns with business objectives and technical requirements. The IT Director is in charge of overseeing the project and making sure that technical goals are met; developers are in charge of implementing new functionality and taking care of technical debt; end users—mainly students at IE University—interact with the enhanced features; and QA/testers ensure the system is functioning properly and meets quality standards prior to deployment.
 
-
+## Software context
 <!-- TODO: Provide a Product Description.
 
 - Describe why the software (or upgrade) is being developed,  
@@ -18,7 +18,6 @@ Another key aspect of the project is the involvement of various stakeholders. Id
 This section should also summarize the decision to develop software of a particular type. 
 For some software types, certain sections are not applicable
  -->
-
 
 ## Assumptions and Constrains
 
