@@ -12,7 +12,7 @@ Another key aspect of the project is the involvement of various stakeholders. Id
 
 IE Corp Bank is currently using a web-based application to handle very basic inputs from users regarding bank management systems. However, as this is a university bank management system, the architecture must be updated to meet both security and scalability, which are extremely important factors for the environment. During the initial phase, there will be a limited number of users, around 100; however, the full extent of this application should sustain around 5,000 users, which can be scaled quickly using Azure.
 
-The backend and the frontend must work seamlessly to create a full-stack web application. The backend will be structured using Flask, along with Azure application insights. Azure Bicep, specifically an Infrastructure-as-Code tool, allows access to the platform to manage the SQL database schema and the API endpoints. 
+The backend and the frontend must work seamlessly to create a full-stack web application. The backend will be structured using **Flask**, along with **Azure application insights**. Specifically, Azure Bicep, specifically an Infrastructure-as-Code tool, allows access to the platform to manage the SQL database schema and the API endpoints. 
 
 The frontend will be built using **Vue.js version 2**, a common JavaScript framework for deployment, and is well-suited for the changes required by this project. Finally, the **GitHub workflow** will be used to streamline development and ensure version control, collaboration, and User Acceptance Testing (UAT), which is a critical part of testing. All of this will help ensure secure maintenance and a well-rounded development environment, ensuring a successful web development process.
 
