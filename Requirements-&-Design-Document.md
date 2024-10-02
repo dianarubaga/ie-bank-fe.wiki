@@ -1,12 +1,13 @@
 ## Introduction
-IE Bank Corp is a bank primarily used by students within the IE university community, which is a web-based basic bank account management system that needs improvement. The goal is to enhance and upgrade the system to better meet user needs while supporting key business objectives. This project will both focus on the frontend platform, web interface, and the backend, API, and database interactions. The aim of this project is to include new features, requested by the business analyst, within this web application and subsequently deploy this application.
+IE Bank Corp is a bank primarily used by students within the IE university community, which is a web-based basic bank account management system that needs improvement. The goal is to enhance and upgrade the system to better meet user needs while supporting key business objectives. This project will focus on both the frontend platform, where the user will interact, and the backend, API, and database interactions. The aim of this project is to include new features, requested by the business analyst, within this web application and subsequently deploy this application, improving both frontend and backend components, while ensuring smooth integration with the existing infrastructure.
 
-The key features that are necessary to upgrade and apply to the web application, to improve the use and capability of the application would be:
+The key features that are necessary to upgrade and apply to the web application, to improve the use and capability of the application, are as follows:
 - To implement a homepage that is displayed when users access the root URL.
 - Enable users to add a new field, specifically the country of residence, to the bank account data during account creation.
 - Enhance testing requirements, monitoring capabilities, and proper documentation to ensure successful deployment before releasing to production.
 
-Another key aspect of the project is the involvement of various stakeholders. Identifying these stakeholders is crucial, as it will shape how software managers and developers collaborate with both the business consultants and the IT director to ensure the project aligns with business objectives and technical requirements. The IT Director is in charge of overseeing the project and making sure that technical goals are met; developers are in charge of implementing new functionality and taking care of technical debt; end users—mainly students at IE University—interact with the enhanced features; and QA/testers make sure the system is functioning properly and meets quality standards prior to deployment.
+Another key aspect of the project is the involvement of various stakeholders. Identifying these stakeholders is crucial, as it will shape how software managers and developers collaborate with both the business consultants and the IT director to ensure the project aligns with business objectives and technical requirements. The IT Director is in charge of overseeing the project and making sure that technical goals are met; developers are in charge of implementing new functionality and taking care of technical debt; end users—mainly students at IE University—interact with the enhanced features; and QA/testers ensure the system is functioning properly and meets quality standards prior to deployment.
+
 
 <!-- TODO: Provide a Product Description.
 
