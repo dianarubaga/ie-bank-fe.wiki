@@ -38,8 +38,6 @@ It is assumed that users will access the system via modern web browsers (Chrome,
 5. Continuous Internet Connectivity:
 It is assumed that both development and production environments will have stable and uninterrupted internet access, as the system depends heavily on cloud-based services.
 
-### Constraints
-
 # Constraints
 
 Constraints are factors that are not within the project's control, and they may negatively affect or limit the project's success. Some constraints in this project include:
