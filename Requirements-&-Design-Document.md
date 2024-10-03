@@ -38,37 +38,27 @@ It is assumed that users will access the system via modern web browsers (Chrome,
 5. Continuous Internet Connectivity
 It is assumed that both development and production environments will have stable and uninterrupted internet access, as the system depends heavily on cloud-based services.
 
-
-<!-- TODO: Provide a list of assumptions that are made in the design of the software.
-
-Assumptions are statements about future situations, beyond the control of the project, 
-whose outcome influence the success of a project. Identify basic assumptions upon which 
-the specific software requirements depend such that if the assumptions change, the 
-requirements also change.
-
-Assumptions include:  
-- Availability of a hardware / software platform  
-- Developments in technology  
-- Availability of personnel 
-- Availability of specific equipment
- -->
-
 ### Constraints
 
-<!-- TODO: Provide a list of constraints that are imposed on the design of the software.
+# Constraints
 
-Constraints are conditions outside the control of the project that limit the design 
-alternatives. Describe any high level items that limit the developer's options for designing 
-the software such as: 
-- Standards (including hardware and software) Imposed on the Solution  
-- Schedule  
-- Budget  
-- Preferred Software Programming Language(s)  
-- Required Development Tools  
-- Handling of Security Requirements (if any)  
-- Potential Risks 
-- Policy and Regulation
- -->
+Constraints are factors that are not within the project's control, and they may negatively affect or limit the project's success. Some constraints in this project include:
+
+1. Platform Standards
+The project backend and frontend must be deployed using Azure, Flask, and Vue.js. No other development platforms will be used, even if they are considered superior. Additionally, the use of the GitHub Flow for version control restricts the flow and progression of the project.
+
+2. Security Requirements and Compliance
+As this project involves a banking system, security and user authentication are essential requirements. The system must comply with IT policies or regulations enforced by IE University, which may include restrictions on data storage, network access, and software tools used.
+
+3. Development Schedule
+This project follows a strict schedule and deadline that must be adhered to. This includes the final deployment and User Acceptance Testing (UAT), which could take a significant amount of time.
+
+4. Budget
+As this project operates on Azure, a pay-as-you-go platform, the solution must be cost-effective and align with the budgetary guidelines provided.
+
+5. Potential Risks
+There are risks associated with the short timeline, scalability requirements, and the cost of Azure cloud services, which may impact the project's budget and success.
+
 
 ## General System Description
 
