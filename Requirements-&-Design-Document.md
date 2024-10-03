@@ -10,13 +10,6 @@ Another key aspect of the project is the involvement of various stakeholders. Id
 
 ###Team members 
 
-List the names, titles, and roles of the project team members.
-• Performing Organizations and their Responsibilities: Describes the
-participating organizations, and who will do what throughout the project
-• Technical Management and Control: Describes the management approach that
-will be used to guide the project and ensure that cost, delivery, and schedule are
-met. Includes a description of rules and regulations that the project team will
-follow, and procedures for tracking progress and managing variances to plan.
 
 ### Software context
 
