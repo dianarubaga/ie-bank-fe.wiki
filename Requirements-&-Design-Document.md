@@ -23,12 +23,8 @@ Assumptions are situations that the project cannot completely control, but their
 The initial scale of this project will be around 100 users; however, the system must be able to accommodate this increase using Azure's scaling capabilities.
 
 2. Stable Development Environment
-The team will have access to all the necessary tools to create this project and fulfill the requirements, including:
-- Visual Studio Code
-- Flask
-- Vue.js
-- GitHub
-- Azure
+The team will have access to all the necessary tools to create this project and fulfill the requirements, including: Visual Studio Code,
+Flask, Vue.js, GitHub, and Azure
 
 3. Team Availability
 All team members—developers, business analysts, testers, and the IT director—will be available to meet the project timeline and work on the project.
