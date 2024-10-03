@@ -16,9 +16,29 @@ The backend and the frontend must work seamlessly to create a full-stack web app
 
 The frontend will be built using **Vue.js version 2**, a common JavaScript framework for deployment, and is well-suited for the changes required by this project. Finally, the **GitHub workflow** will be used to streamline development and ensure version control, collaboration, and User Acceptance Testing (UAT), which is a critical part of testing. All of this will help ensure secure maintenance and a well-rounded development environment, ensuring a successful web development process.
 
-### Assumptions and Constrains
-
 ### Assumptions
+
+Assumptions are situations that the project cannot completely control, but their outcome positively impacts the project. Some assumptions within this project are:
+1. Scalability Requirements
+The initial scale of this project will be around 100 users; however, the system must be able to accommodate this increase using Azure's scaling capabilities.
+
+2. Stable Development Environment
+The team will have access to all the necessary tools to create this project and fulfill the requirements, including:
+- Visual Studio Code
+- Flask
+- Vue.js
+- GitHub
+- Azure
+
+3. Team Availability
+All team members—developers, business analysts, testers, and the IT director—will be available to meet the project timeline and work on the project.
+
+4. Browser Compatibility
+It is assumed that users will access the system via modern web browsers (Chrome, Firefox, Safari, Edge), and the system will not need to support outdated browsers.
+
+5. Continuous Internet Connectivity
+It is assumed that both development and production environments will have stable and uninterrupted internet access, as the system depends heavily on cloud-based services.
+
 
 <!-- TODO: Provide a list of assumptions that are made in the design of the software.
 
