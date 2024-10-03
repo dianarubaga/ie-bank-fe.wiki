@@ -16,15 +16,7 @@ The backend and the frontend must work seamlessly to create a full-stack web app
 
 The frontend will be built using **Vue.js version 2**, a common JavaScript framework for deployment, and is well-suited for the changes required by this project. Finally, the **GitHub workflow** will be used to streamline development and ensure version control, collaboration, and User Acceptance Testing (UAT), which is a critical part of testing. All of this will help ensure secure maintenance and a well-rounded development environment, ensuring a successful web development process.
 
-<!-- TODO: Provide a Product Description.
-
-
-This section should also summarize the decision to develop software of a particular type. 
-For some software types, certain sections are not applicable
- -->
-
-
-## Assumptions and Constrains
+### Assumptions and Constrains
 
 ### Assumptions
 
