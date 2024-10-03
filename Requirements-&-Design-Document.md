@@ -24,6 +24,8 @@ For some software types, certain sections are not applicable
  -->
 
 
+## Assumptions and Constrains
+
 ### Assumptions
 
 <!-- TODO: Provide a list of assumptions that are made in the design of the software.
