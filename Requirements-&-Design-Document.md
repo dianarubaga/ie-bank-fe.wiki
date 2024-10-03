@@ -8,6 +8,16 @@ The key features that are necessary to upgrade and apply to the web application,
 
 Another key aspect of the project is the involvement of various stakeholders. Identifying these stakeholders is crucial, as it will shape how software managers and developers collaborate with both the business consultants and the IT director to ensure the project aligns with business objectives and technical requirements. The IT Director is in charge of overseeing the project and making sure that technical goals are met; developers are in charge of implementing new functionality and taking care of technical debt; end users—mainly students at IE University—interact with the enhanced features; and QA/testers ensure the system is functioning properly and meets quality standards prior to deployment.
 
+###Team members 
+
+List the names, titles, and roles of the project team members.
+• Performing Organizations and their Responsibilities: Describes the
+participating organizations, and who will do what throughout the project
+• Technical Management and Control: Describes the management approach that
+will be used to guide the project and ensure that cost, delivery, and schedule are
+met. Includes a description of rules and regulations that the project team will
+follow, and procedures for tracking progress and managing variances to plan.
+
 ### Software context
 
 IE Corp Bank is currently using a web-based application to handle very basic inputs from users regarding bank management systems. However, as this is a university bank management system, the architecture must be updated to meet both security and scalability, which are extremely important factors for the environment. During the initial phase, there will be a limited number of users, around 100; however, the full extent of this application should sustain around 5,000 users, which can be scaled quickly using Azure.
