@@ -64,7 +64,7 @@ There are risks associated with the short timeline, scalability requirements, an
 
 ## Software Requirements
 
-## Functional requirements
+### Functional requirements
 
 <!-- TODO: describe 20 functional requirements. These requirements should describe high-level business functions performed by the system. Each requirement should be uniquely numbered and identified for traceability.  
 - Describe engineering algorithms and business rules to be used in general terms  
@@ -75,7 +75,7 @@ There are risks associated with the short timeline, scalability requirements, an
 - Requirements Traceability Matrix: A Requirements Traceability Matrix (RTM) helps track the requirements and features of the software throughout the software process.
 -->
 
-## Non-functional requirements
+### Non-functional requirements
 
 ### Security
 
