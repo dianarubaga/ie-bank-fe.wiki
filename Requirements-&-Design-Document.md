@@ -16,6 +16,11 @@ IE Corp Bank is currently using a web-based application to handle very basic inp
 The backend and the frontend must work seamlessly to create a full-stack web application. The backend will be structured using **Flask**, along with **Azure application insights**. Specifically, Azure Bicep, specifically an Infrastructure-as-Code tool, allows access to the platform to manage the SQL database schema and the API endpoints. 
 
 The frontend will be built using **Vue.js version 2**, a common JavaScript framework for deployment, and is well-suited for the changes required by this project. Finally, the **GitHub workflow** will be used to streamline development and ensure version control, collaboration, and User Acceptance Testing (UAT), which is a critical part of testing. All of this will help ensure secure maintenance and a well-rounded development environment, ensuring a successful web development process.
+To manage the development lifecycle, GitHub Workflow will be employed to streamline the version control process, collaboration, and ensure continuous integration/continuous deployment (CI/CD). The development process will include User Acceptance Testing (UAT) as a critical step, ensuring the application meets user requirements and expectations before release.
+
+The architecture must highlight the security measures, such as data encryption, user authentication, and secure APIs, to protect sensitive user and financial information. Also, the system must be able to scale and maintain robust performance under higher user loads thus Azure’s scalable infrastructure will be used.
+
+Finally, a well-rounded development environment will be established, incorporating automated testing, detailed logging, and regular updates to ensure the application remains secure, scalable, and efficient throughout its lifecycle. This approach will ensure a seamless and efficient user experience while maintaining the integrity of the bank management system.
 
 ### Assumptions
 
