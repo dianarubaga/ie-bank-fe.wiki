@@ -165,6 +165,22 @@ Reference links:
 
 <!-- TODO: Add a data flow diagram that represents the data flow of the system. -->
 
+## Design
+
+###  infrastructure arch design 
+### gui mockup
+
+### Environments design
+
+<!-- TODO: Describe the environments the proposed system requires: local development environment, cloud  development environment and user acceptance test environment.
+
+Describe the purpose of each environments and the components they are made of.
+-->
+
+## Release strategy
+
+<!-- TODO: Describe how you have designed your release strategy. Include a description of the elements you need in order to deploy your code and infrastructure to each of the environments you have defined.
+
 ## Software Quality Assurance (SQA) requirements
 
 ### Test plan
