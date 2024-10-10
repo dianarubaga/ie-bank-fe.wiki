@@ -8,8 +8,6 @@ The key features that are necessary to upgrade and apply to the web application,
 
 Another key aspect of the project is the involvement of various stakeholders. Identifying these stakeholders is crucial, as it will shape how software managers and developers collaborate with both the business consultants and the IT director to ensure the project aligns with business objectives and technical requirements. The IT Director is in charge of overseeing the project and making sure that technical goals are met; developers are in charge of implementing new functionality and taking care of technical debt; end users—mainly students at IE University—interact with the enhanced features; and QA/testers ensure the system is functioning properly and meets quality standards prior to deployment.
 
-### Team members 
-
 
 ### Software context
 
@@ -57,13 +55,87 @@ As this project operates on Azure, a pay-as-you-go platform, the solution must b
 5. Potential Risks:
 There are risks associated with the short timeline, scalability requirements, and the cost of Azure cloud services, which may impact the project's budget and success.
 
+### Team members 
 
-## General System Description
+## Software Requirements
 
-### System Context
+## Functional requirements
 
-<!-- TODO: Describe the functions of each component and identify the respective interfaces (frontend, backend, database)
- -->
+<!-- TODO: describe 20 functional requirements. These requirements should describe high-level business functions performed by the system. Each requirement should be uniquely numbered and identified for traceability.  
+- Describe engineering algorithms and business rules to be used in general terms  
+- Describe sources of inputs (manual data entry, read files, etc.) 
+- Describe the range of validity of input and validation  
+- Describe any processing requirements: such as validity checks, sequence of operations, error handling, or responses to abnormal situations and degraded operations  
+- Describe the outputs required: such as report formats, plotting, etc. 
+- Requirements Traceability Matrix: A Requirements Traceability Matrix (RTM) helps track the requirements and features of the software throughout the software process.
+-->
+
+## Non-functional requirements
+
+### Security
+
+<!-- TODO: describe 5 non functional requirements for application system security controls applied for each environment;
+
+Reference links:
+- Azure App Service: https://learn.microsoft.com/en-us/azure/app-service/overview-security
+- Azure Database for PostgreSQL: https://learn.microsoft.com/en-us/azure/postgresql/flexible-server/concepts-security
+-->
+
+### Availability and reliability
+
+<!-- TODO: describe 5 non functional requirements for system availability, which is the time when the application must be available for use and times that are most acceptable for maintenance; and for system reliability, which is the probability that the system will operate without failure over a specified time period. Reliability aims to minimize system failures and downtime, while availability aims to maximize operational time.
+
+Reference links:
+- Service Level Agreements (SLA) for Azure Services: https://www.microsoft.com/licensing/docs/view/Service-Level-Agreements-SLA-for-Online-Services?lang=1
+- Product availability: https://azure.microsoft.com/en-us/explore/global-infrastructure/products-by-region/
+- Azure reliability documentation: https://learn.microsoft.com/en-us/azure/reliability/overview
+- Reliability guides by service: https://learn.microsoft.com/en-us/azure/reliability/overview-reliability-guidance
+- Azure App Service: https://learn.microsoft.com/en-us/azure/reliability/reliability-app-service?tabs=cli#availability-zone-support
+- PostgreSQL: https://learn.microsoft.com/en-us/azure/reliability/reliability-postgresql-flexible-server
+
+-->
+
+### Recoverability
+
+<!-- TODO: describe 5 non functional requirements for system recoverability, which is the ability to restore the system to a specified operational level after a disaster or other failure. Recoverability aims to minimize the time and data lost during a system failure.
+
+Reference links:
+- Disaster recovery overview: https://learn.microsoft.com/en-us/azure/reliability/disaster-recovery-overview
+- Azure App Service: https://learn.microsoft.com/en-us/azure/reliability/reliability-app-service?tabs=cli#availability-zone-support
+- PostgreSQL: https://learn.microsoft.com/en-us/azure/reliability/reliability-postgresql-flexible-server
+-->
+
+### Business Continuity
+
+<!-- TODO: describe 5 non functional requirements for business continuity, which is the ability of an organization to maintain essential functions during, as well as after, a disaster has occurred. Business continuity aims to minimize the impact of a disaster on the organization.
+
+Reference links:
+- Business Continuity Management Program: https://learn.microsoft.com/en-us/azure/reliability/business-continuity-management-program
+-->
+
+### Cost management
+
+<!-- TODO: describe 5 non functional requirements for cost management, which is the process of planning and controlling the budget of a project or business. Cost management aims to minimize the cost of the project or business.
+
+Reference links:
+- Gets started: Manage cloud costs: https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/get-started/manage-costs
+- Azure App Service: https://azure.microsoft.com/en-us/pricing/details/app-service/linux
+- PostgreSQL: https://azure.microsoft.com/en-us/pricing/details/postgresql/flexible-server/
+-->
+
+### System maintenance and support
+
+<!-- TODO: describe 5 non functional requirements for system maintenance and support, which is the process of maintaining and supporting the system for end users in production. System maintenance and support aims to minimize the time and effort required to maintain and support the system.
+
+Reference links:
+- Azure Monitor overview: https://learn.microsoft.com/en-us/azure/azure-monitor/overview
+- Azure Application Insights overview: https://learn.microsoft.com/en-us/azure/azure-monitor/app/app-insights-overview
+- Overview of Log Analytics in Azure Monitor: https://learn.microsoft.com/en-us/azure/azure-monitor/logs/log-analytics-overview
+- Apply design principles and advanced operations: https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/manage/design-principles
+- Workload operations in cloud management: https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/manage/considerations/workload
+
+
+
 
 ### Infrastructure Architecture design
 
