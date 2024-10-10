@@ -197,3 +197,12 @@ Describe the purpose of each environments and the components they are made of.
 
 <!-- TODO: Describe how you have designed your release strategy. Include a description of the elements you need in order to deploy your code and infrastructure to each of the environments you have defined.
 -->
+
+## Software Quality Assurance (SQA) requirements
+
+### Test plan
+
+<!-- TODO: The following Test Plan sections contain a project-specific description of testing for this project.
+- Testing Approach: A general overview of the plan for testing the entire system is given here. Included are how each major group of software features will be tested, major testing activities, techniques, and testing tools to be used.
+- Tests to be Performed: This describe a detailed explanation of the tests that have been developed for the system, including links to each of the tests and to the test results.
+-->
