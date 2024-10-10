@@ -167,36 +167,33 @@ Reference links:
 
 ## Design
 
-###  infrastructure arch design 
-### gui mockup
+### Infrastructure Architecture design
+
+<!-- TODO: Draw a diagram that depicts the infrastructure architecture design of the system for each environment. Below, provide a description of all the necessary components, include a description of the configuration that will be enabled for each infrastructure component.
+
+Reference links:
+•⁠  ⁠Basic web application: https://learn.microsoft.com/en-us/azure/architecture/web-apps/app-service/architectures/basic-web-app
+•⁠  ⁠Scalable web and mobile applications using Azure Database for PostgreSQL: https://learn.microsoft.com/en-us/azure/architecture/solution-ideas/articles/scalable-web-and-mobile-applications-using-azure-database-for-postgresql
+•⁠  ⁠Azure Well-Architected Framework perspective on Azure App Service (Web Apps): https://learn.microsoft.com/en-us/azure/well-architected/service-guides/app-service-web-apps
+•⁠  ⁠Azure Well-Architected Framework review - Azure Database for PostgreSQL: https://learn.microsoft.com/en-us/azure/well-architected/service-guides/postgresql
+•⁠  ⁠Azure App Service: https://learn.microsoft.com/en-us/azure/app-service/overview
+•⁠  ⁠Azure Database for PostgreSQL: https://learn.microsoft.com/en-us/azure/postgresql/flexible-server/service-overview
+-->
+
+### GUI mockups
+<!-- TODO: Provide sketches of how the User Interface would be structured, along with any styling details(fonts, color palette, etc).
+
+There should be a mockup for every different view in the application
+-->
 
 ### Environments design
 
 <!-- TODO: Describe the environments the proposed system requires: local development environment, cloud  development environment and user acceptance test environment.
 
 Describe the purpose of each environments and the components they are made of.
--->
-
-## Release strategy
-
-<!-- TODO: Describe how you have designed your release strategy. Include a description of the elements you need in order to deploy your code and infrastructure to each of the environments you have defined.
-
-## Software Quality Assurance (SQA) requirements
-
-### Test plan
-
-<!-- TODO: The following Test Plan sections contain a project-specific description of testing for this project.
-- Testing Approach: A general overview of the plan for testing the entire system is given here. Included are how each major group of software features will be tested, major testing activities, techniques, and testing tools to be used.
-- Tests to be Performed: This describe a detailed explanation of the tests that have been developed for the system, including links to each of the tests and to the test results.
 -->
 
 ### Release strategy
 
 <!-- TODO: Describe how you have designed your release strategy. Include a description of the elements you need in order to deploy your code and infrastructure to each of the environments you have defined.
-
-### Environments design
-
-<!-- TODO: Describe the environments the proposed system requires: local development environment, cloud  development environment and user acceptance test environment.
-
-Describe the purpose of each environments and the components they are made of.
 -->
