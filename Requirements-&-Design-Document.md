@@ -242,6 +242,5 @@ To run the tests on the backend:
 ```bash
 python -m pytest -v --cov=iebank_api
 ```
-
-![](https://drive.google.com/file/d/1otoLGZtlL-40dPNhZrKIWV9wDMoUUcnW/view?usp=sharing)
+<img width="570" alt="Screenshot 2024-10-13 at 16 50 54" src="https://github.com/user-attachments/assets/f28e353a-5642-44f4-b4d4-73aaf65174b5">
 
