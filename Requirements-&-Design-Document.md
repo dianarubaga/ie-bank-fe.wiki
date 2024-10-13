@@ -357,17 +357,27 @@ There are risks associated with the short timeline, scalability requirements, an
 
 ### Availability and reliability
 
-<!-- TODO: describe 5 non functional requirements for system availability, which is the time when the application must be available for use and times that are most acceptable for maintenance; and for system reliability, which is the probability that the system will operate without failure over a specified time period. Reliability aims to minimize system failures and downtime, while availability aims to maximize operational time.
+1. **High availability**:  
+   The application must be available 90% of the time within a 30-day period at the start of the deployment. This helps to minimize the chances of failures, bugs, or connectivity issues. This requirement should be met in both UAT and PROD environments.  
+   - a. Use **Azure App Service** configured with **Availability Zones**, ensuring that the system remains operational even if one data center fails.  
+   - b. Set up **Azure Database for PostgreSQL Flexible Server** with high availability and scalability.
 
-Reference links:
-- Service Level Agreements (SLA) for Azure Services: https://www.microsoft.com/licensing/docs/view/Service-Level-Agreements-SLA-for-Online-Services?lang=1
-- Product availability: https://azure.microsoft.com/en-us/explore/global-infrastructure/products-by-region/
-- Azure reliability documentation: https://learn.microsoft.com/en-us/azure/reliability/overview
-- Reliability guides by service: https://learn.microsoft.com/en-us/azure/reliability/overview-reliability-guidance
-- Azure App Service: https://learn.microsoft.com/en-us/azure/reliability/reliability-app-service?tabs=cli#availability-zone-support
-- PostgreSQL: https://learn.microsoft.com/en-us/azure/reliability/reliability-postgresql-flexible-server
+2. **System reliability, Downtime, and Failures**:  
+   The web app should be designed to operate without failure for 90% of the time in a 30-day period. All maintenance should be scheduled during off-peak hours and continuously monitored.  
+   - a. Implement **Azure Monitor** and **Azure Application Insights** to understand system performance and anomalies.  
+   - b. Use **health probes** in the Azure App Service to detect and perform automatic restarts if the system encounters irregular behavior.
 
--->
+3. **Disaster recovery and Backup**:  
+   Ensure that all systems can recover from disasters with near-zero data loss and minimal downtime.
+
+4. **Scalability**:  
+   Since this app has the potential to scale rapidly, the web app should be able to automatically scale based on the user load to avoid problems caused by traffic spikes. It should dynamically scale based on demand.  
+   - a. Use **Azure App Service Autoscale** to automatically adjust the number of instances.  
+   - b. Implement **Azure Load Balancer** to distribute traffic evenly across instances.
+
+5. **Maintenance and Monitoring**:  
+   Maintenance windows should be frequent and well-advertised to users, allowing them to plan accordingly. While availability is prioritized, maintenance is necessary to apply updates, patches, or upgrades to ensure the system's health.  
+   - a. Use **Azure Monitor** and **Azure Application Insights** to track system performance and detect issues early.
 
 ### Recoverability
 
