@@ -185,66 +185,64 @@ There are risks associated with the short timeline, scalability requirements, an
       Provide downloadable financial reports in PDF or CSV format.
 
 11. **Retrieve Account by ID**:
-   - **Engineering algorithms and business rules**:  
-     Retrieve account details based on a unique account ID.
-   - **Sources of inputs**:  
-     User-provided, manually inputted account ID.
-   - **Range of validity of input and validation**:  
-     Ensure the ID exists and belongs to an active account.
-   - **Processing requirements**:  
-     Fetch the account data from the backend, and handle errors if the ID is invalid.
-   - **Outputs**:  
-     Display account details or an error message if the account does not exist.
+    - **Engineering algorithms and business rules**:  
+      Retrieve account details based on a unique account ID.
+    - **Sources of inputs**:  
+      User-provided, manually inputted account ID.
+    - **Range of validity of input and validation**:  
+      Ensure the ID exists and belongs to an active account.
+    - **Processing requirements**:  
+      Fetch the account data from the backend, and handle errors if the ID is invalid.
+    - **Outputs**:  
+      Display account details or an error message if the account does not exist.
 
 12. **Account Balance Inquiry**:
-   - **Engineering algorithms and business rules**:  
-     Retrieve and display the balance of a specific account.
-   - **Sources of inputs**:  
-     User-selected account.
-   - **Range of validity of input and validation**:  
-     Ensure the account is active and valid, searched by ID, name, or other valid inputs.
-   - **Processing requirements**:  
-     Query the database for the current balance, and handle errors if the account is invalid.
-   - **Outputs**:  
-     Display the current account balance.
+    - **Engineering algorithms and business rules**:  
+      Retrieve and display the balance of a specific account.
+    - **Sources of inputs**:  
+      User-selected account.
+    - **Range of validity of input and validation**:  
+      Ensure the account is active and valid, searched by ID, name, or other valid inputs.
+    - **Processing requirements**:  
+      Query the database for the current balance, and handle errors if the account is invalid.
+    - **Outputs**:  
+      Display the current account balance.
 
 13. **Check Account Status**:
-   - **Engineering algorithms and business rules**:  
-     Check if an account is active or inactive.
-   - **Sources of inputs**:  
-     Account ID.
-   - **Range of validity of input and validation**:  
-     Ensure the account exists and is valid.
-   - **Processing requirements**:  
-     Query the account status from the database.
-   - **Outputs**:  
-     Display the account’s current status.
+    - **Engineering algorithms and business rules**:  
+      Check if an account is active or inactive.
+    - **Sources of inputs**:  
+      Account ID.
+    - **Range of validity of input and validation**:  
+      Ensure the account exists and is valid.
+    - **Processing requirements**:  
+      Query the account status from the database.
+    - **Outputs**:  
+      Display the account’s current status.
 
 14. **Make Transfers**:
-   - **Engineering algorithms and business rules**:  
-     Transfer funds between two accounts within the web application and database.
-   - **Sources of inputs**:  
-     Two user-provided account details and the amount to transfer (one to debit and one to credit).
-   - **Range of validity of input and validation**:  
-     Ensure sufficient balance and that both accounts exist and are active.
-   - **Processing requirements**:  
-     Deduct the amount from the sender’s account, add it to the receiver’s account, and handle errors if the transfer fails.
-   - **Outputs**:  
-     Confirmation of successful transfer or an error message if it fails.
+    - **Engineering algorithms and business rules**:  
+      Transfer funds between two accounts within the web application and database.
+    - **Sources of inputs**:  
+      Two user-provided account details and the amount to transfer (one to debit and one to credit).
+    - **Range of validity of input and validation**:  
+      Ensure sufficient balance and that both accounts exist and are active.
+    - **Processing requirements**:  
+      Deduct the amount from the sender’s account, add it to the receiver’s account, and handle errors if the transfer fails.
+    - **Outputs**:  
+      Confirmation of successful transfer or an error message if it fails.
 
 15. **Account Creation and Validation**:
-   - **Engineering algorithms and business rules**:  
-     Ensure all required fields are filled and validated when creating an account.
-   - **Sources of inputs**:  
-     User-provided account details such as name, currency, and country.
-   - **Range of validity of input and validation**:  
-     Ensure all fields are valid before creating the account.
-   - **Processing requirements**:  
-     Validate input fields, create the account, and handle errors if validation fails.
-   - **Outputs**:  
-     Provide confirmation of successful account creation or an error message if creation fails.
-
-
+    - **Engineering algorithms and business rules**:  
+      Ensure all required fields are filled and validated when creating an account.
+    - **Sources of inputs**:  
+      User-provided account details such as name, currency, and country.
+    - **Range of validity of input and validation**:  
+      Ensure all fields are valid before creating the account.
+    - **Processing requirements**:  
+      Validate input fields, create the account, and handle errors if validation fails.
+    - **Outputs**:  
+      Provide confirmation of successful account creation or an error message if creation fails.
 
 
 ### Non-functional requirements
