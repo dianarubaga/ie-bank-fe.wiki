@@ -172,7 +172,7 @@ There are risks associated with the short timeline, scalability requirements, an
    - **Outputs**:  
      Display search results or a message indicating no accounts found.
 
-5. **Generate Financial Reports**:
+10. **Generate Financial Reports**:
    - **Engineering algorithms and business rules**:  
      Generate financial reports based on account data.
    - **Sources of inputs**:  
