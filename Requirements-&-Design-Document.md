@@ -332,12 +332,28 @@ There are risks associated with the short timeline, scalability requirements, an
 
 ### Security
 
-<!-- TODO: describe 5 non functional requirements for application system security controls applied for each environment;
+1. **Data encryption**: All sensitive data should be encrypted both when the web application is at rest and when the data is in transit between databases, frontend (FE), and backend (BE), especially in a bank setting. This protects the user information to avoid data breaches. It should be in both the DEV, UAT, and PROD environments to ensure maximum security.
+   - a. Data in the DB: Use AES-256 encryption to protect all data stored in the Azure Database for PostgreSQL. This is applied automatically by the Azure service.
+   - b. When data is being communicated:Use TLS 1.2 or higher for securing communication between the web app (frontend/backend) and the database.
 
-Reference links:
-- Azure App Service: https://learn.microsoft.com/en-us/azure/app-service/overview-security
-- Azure Database for PostgreSQL: https://learn.microsoft.com/en-us/azure/postgresql/flexible-server/concepts-security
--->
+2. **Identity and Access control**:  
+   There must be a strong Role-based Access control, and only authorised users in the application team and business team should have access to sensitive data, based on the assigned roles. This should mostly be in the PROD environment where the web application has access to more sensitive data.
+   - a. Use Azure Active Directory (Azure AD) to manage multi-factor authentication.
+   - b. Implement Azure RBAC to control which users have access to what.
+
+3. **Network security and Firewall rules**:  
+   Firewall and network security must be put in place to restrict unauthorised access, with trusted IP addresses. This should be done in the PROD environment.
+   - a. Configure firewall rules for the Azure Database for PostgreSQL.
+   - b. Use Azure App Service Environment (ASE) with isolated networks.
+
+4. **Automated threat detection and monitoring**:  
+   Automated service that continuously monitors to find suspicious activities on the network, or unusual patterns that might be linked to brute-force attacks. They should send alerts, and be implemented in all environments.
+   - a. Enable Azure Security Center and Advanced Threat Protection (ATP) for both the web app and the database, as it looks for malicious activities.
+
+5. **Backup and Recovery**:  
+   Regular backups must be put in place in case of an issue or failure, protecting data integrity and ensuring that there is little to no downtime. In case of issues, the web application should recover quickly using backups.
+   - a. Enable automated backups for the Azure Database for PostgreSQL, including point-in-time recovery, which allows for the database to be restored to any backup previously done.
+
 
 ### Availability and reliability
 
