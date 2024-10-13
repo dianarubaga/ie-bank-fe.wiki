@@ -88,6 +88,53 @@ There are risks associated with the short timeline, scalability requirements, an
    - **Outputs**:  
      Provide a confirmation message upon successful deletion or display an error message if deletion fails.
 
+3. **Create User account**:
+   - **Engineering algorithms and business rules**:  
+     Insert a new account record into the database.
+   - **Sources of inputs**:  
+     Manual input variables provided by the user.
+   - **Range of validity of input and validation**:  
+     Ensure all required fields are filled and valid (e.g., currency should be ISO-compliant). Check for duplicate account numbers.
+   - **Processing requirements**:  
+     Validate all inputs, generate a unique account number, and store the account in the database.
+   - **Outputs**:  
+     Provide a confirmation message if the account is added successfully, or display an error message if account creation fails.
+
+4. **Add country for account**:
+   - **Engineering algorithms and business rules**:  
+     Add the country field for an account that has just been created.
+   - **Sources of inputs**:  
+     User-provided, manually inputted country information.
+   - **Range of validity of input and validation**:  
+     The country must be a valid ISO 3166 country code and cannot be empty.
+   - **Processing requirements**:  
+     Insert the country for the account and handle validation errors if the country is invalid.
+   - **Outputs**:  
+     Display a success message or an error message if the update fails.
+
+5. **Add currency for account**:
+   - **Engineering algorithms and business rules**:  
+     Add the currency field for an account that has just been created.
+   - **Sources of inputs**:  
+     User-provided, manually inputted currency information.
+   - **Range of validity of input and validation**:  
+     The currency must be a valid ISO 4217 currency code and cannot be empty.
+   - **Processing requirements**:  
+     Insert the currency for the account and handle validation errors if the currency is invalid.
+   - **Outputs**:  
+     Display a success message or an error message if an invalid currency is provided.
+
+6. **Add name for account**:
+   - **Engineering algorithms and business rules**:  
+     Add the name field for an account that has just been created.
+   - **Sources of inputs**:  
+     User-provided, manually inputted name information.
+   - **Range of validity of input and validation**:  
+     The name must be valid and cannot be empty.
+   - **Processing requirements**:  
+     Insert the name for the account.
+   - **Outputs**:  
+     Provide a confirmation of successful update or display an error message if the update fails.
 
 ### Non-functional requirements
 
