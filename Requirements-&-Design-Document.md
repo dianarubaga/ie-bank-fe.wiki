@@ -243,6 +243,65 @@ There are risks associated with the short timeline, scalability requirements, an
       Validate input fields, create the account, and handle errors if validation fails.
     - **Outputs**:  
       Provide confirmation of successful account creation or an error message if creation fails.
+16. **Make Deposits**:
+    - **Engineering algorithms and business rules**:  
+      Deposit funds into an account.
+    - **Sources of inputs**:  
+      User-provided account ID and deposit amount.
+    - **Range of validity of input and validation**:  
+      Ensure the account is valid and the deposit amount is positive.
+    - **Processing requirements**:  
+      Add the deposit amount to the account balance.
+    - **Outputs**:  
+      Provide confirmation of a successful deposit.
+
+17. **Withdraw Funds**:
+    - **Engineering algorithms and business rules**:  
+      Withdraw funds from an account.
+    - **Sources of inputs**:  
+      User-provided account ID and withdrawal amount.
+    - **Range of validity of input and validation**:  
+      Ensure the account has sufficient funds and the withdrawal amount is valid.
+    - **Processing requirements**:  
+      Deduct the withdrawal amount from the account balance.
+    - **Outputs**:  
+      Provide confirmation of a successful withdrawal.
+
+18. **Session Timeout**:
+    - **Engineering algorithms and business rules**:  
+      Log users out after a period of inactivity for security reasons.
+    - **Sources of inputs**:  
+      Session activity.
+    - **Range of validity of input and validation**:  
+      Set a timeout period of 15 minutes and ensure that users are logged out after inactivity.
+    - **Processing requirements**:  
+      Monitor user activity and automatically log them out after the timeout period.
+    - **Outputs**:  
+      Redirect users to the login page after session timeout.
+
+19. **Sort and Filter Accounts**:
+    - **Engineering algorithms and business rules**:  
+      Allow users to sort and filter accounts by criteria such as balance, currency, and status.
+    - **Sources of inputs**:  
+      User-selected sorting and filtering criteria.
+    - **Range of validity of input and validation**:  
+      Ensure that valid criteria are selected.
+    - **Processing requirements**:  
+      Query the database and return accounts based on the selected criteria.
+    - **Outputs**:  
+      Display sorted and filtered account information.
+
+20. **Check Currency Support**:
+    - **Engineering algorithms and business rules**:  
+      Provide a way to verify which currencies are supported by the account.
+    - **Sources of inputs**:  
+      Displaying a list of available currencies such as USD, EUR, GBP, etc., manually inputted by user selection.
+    - **Range of validity of input and validation**:  
+      Only currencies officially supported by the bank, as defined in the configuration file, should be shown.
+    - **Processing requirements**:  
+      Upon request, the system should display supported currencies from a configuration file and present them to the user.
+    - **Outputs**:  
+      Display a dropdown or list of valid currencies that the user can select from when creating an account.
 
 
 ### Non-functional requirements
