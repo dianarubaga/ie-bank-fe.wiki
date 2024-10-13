@@ -207,7 +207,39 @@ Describe the purpose of each environments and the components they are made of.
 
 ### Test plan
 
-<!-- TODO: The following Test Plan sections contain a project-specific description of testing for this project.
-- Testing Approach: A general overview of the plan for testing the entire system is given here. Included are how each major group of software features will be tested, major testing activities, techniques, and testing tools to be used.
-- Tests to be Performed: This describe a detailed explanation of the tests that have been developed for the system, including links to each of the tests and to the test results.
--->
+# Testing Approaches
+
+Testing is super important when looking at web applications, as they must be tested systematically, for maintenance, and with different environments to ensure security and scalability. The testing must focus on functionality and unit testing, and cover the frontend, backend, database, and the infrastructure. The main testing strategies that I employed are unit and functional testing, along with creating a UAT (User Acceptance Testing) environment.
+
+### Testing Approaches
+
+### Unit Testing
+
+The first test strategy I explored and deployed is **unit testing**. I wrote multiple unit tests for specific instances within the model. For example, for the account model, these tests ensure that all the model properties are correctly set, loaded, deleted, or edited. The tests I created include:
+
+- **Test Create Account**: Ensures that creating an account object sets the correct default values.
+- **Test Account Number Generation**: Confirms that the account number generated is 20 digits long and unique.
+- **Test Account Default Balance**: Checks that the default balance of a new account is zero.
+- **Test Account Status**: Verifies that the default status of a newly created account is "Active".
+- **Test `__repr__`**: Verifies that the `__repr__` method of the Account model outputs the expected string representation.
+
+You can access all the unit tests [here](https://github.com/dianarubaga/ie-bank-be/blob/dianatestBE/tests/unit/test_model.py).
+
+### Functional Testing
+
+The second test strategy I explored and deployed is **functional testing**. I wrote multiple functional tests to cover large parts of the system, understanding and testing how different components interact with each other and ensuring the system as a whole works. I tested the API endpoints responsible for CRUD operations (Create, Read, Update, Delete) on the account models that were edited.
+
+- **Test Home Page**: Checks that the home page of the application loads successfully.
+- **Test GET Accounts**: Verifies that the `/accounts` endpoint retrieves a list of accounts.
+- **Test POST Account**: Ensures that a new account can be successfully created via the API.
+- **Test PUT Account**: Checks if an account can be updated.
+- **Test DELETE Account**: Verifies that an account can be deleted and no longer exists in the system.
+
+You can access all the functional tests [here](https://github.com/dianarubaga/ie-bank-be/blob/dianatestBE/tests/functional/test_routes.py).
+
+### Results
+To run the tests on the backend:
+```bash
+python -m pytest -v --cov=iebank_api
+```
+
