@@ -173,16 +173,17 @@ There are risks associated with the short timeline, scalability requirements, an
      Display search results or a message indicating no accounts found.
 
 10. **Generate Financial Reports**:
-   - **Engineering algorithms and business rules**:  
-     Generate financial reports based on account data.
-   - **Sources of inputs**:  
-     Manually inputted by the user, such as the date range, account selection, or other criteria specified by the user.
-   - **Range of validity of input and validation**:  
-     Ensure that all inputs are valid and that the selected accounts exist.
-   - **Processing requirements**:  
-     Collect relevant data from the database, format it into a report, and handle any errors.
-   - **Outputs**:  
-     Provide the user with downloadable financial reports in PDF or CSV format.
+    - **Engineering algorithms and business rules**:  
+      Generate financial reports based on account data.
+    - **Sources of inputs**:  
+      Manually inputted by the user, such as the date range, account selection, or other criteria specified by the user.
+    - **Range of validity of input and validation**:  
+      Ensure that all inputs are valid and that the selected accounts exist.
+    - **Processing requirements**:  
+      Collect relevant data from the database, format it into a report, and handle any errors.
+    - **Outputs**:  
+      Provide downloadable financial reports in PDF or CSV format.
+
 
 
 
