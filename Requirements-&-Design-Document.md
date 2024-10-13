@@ -136,6 +136,56 @@ There are risks associated with the short timeline, scalability requirements, an
    - **Outputs**:  
      Provide a confirmation of successful update or display an error message if the update fails.
 
+7. **Linking with backend database**:
+   - **Engineering algorithms and business rules**:  
+     Ensure all operations are properly linked to backend database queries.
+   - **Sources of inputs**:  
+     Data from user actions like creating, editing, and deleting accounts.
+   - **Range of validity of input and validation**:  
+     Ensure that database connectivity is established before any operation.
+   - **Processing requirements**:  
+     Real-time syncing between frontend and backend. Handle database downtime or failures.
+   - **Outputs**:  
+     Provide confirmation of successful operations or handle errors if the database is unreachable.
+
+8. **View transaction history**:
+   - **Engineering algorithms and business rules**:  
+     Retrieve and display the history of transactions for a specific account.
+   - **Sources of inputs**:  
+     Manually using the Account ID selected by the user.
+   - **Range of validity of input and validation**:  
+     The system should only display the transactions made by the selected account.
+   - **Processing requirements**:  
+     Fetch transactions from the database.
+   - **Outputs**:  
+     Display the transaction history on the frontend.
+
+9. **Search for Accounts**:
+   - **Engineering algorithms and business rules**:  
+     Implement search functionality to find accounts by name, account ID, or general criteria like country or currency.
+   - **Sources of inputs**:  
+     User search query.
+   - **Range of validity of input and validation**:  
+     Ensure that search terms are valid and correspond to existing account information (e.g., name, ID).
+   - **Processing requirements**:  
+     Search the database and handle errors if no matches are found.
+   - **Outputs**:  
+     Display search results or a message indicating no accounts found.
+
+10. **Generate Financial Reports**:
+   - **Engineering algorithms and business rules**:  
+     Generate financial reports based on account data.
+   - **Sources of inputs**:  
+     Manually inputted by the user: Date range, account selection, or other criteria set by the user.
+   - **Range of validity of input and validation**:  
+     Ensure that inputs are valid and that selected accounts exist.
+   - **Processing requirements**:  
+     Collect data from the database, format it into a report, and handle errors in report generation.
+   - **Outputs**:  
+     Provide downloadable financial reports in PDF or CSV format.
+
+
+
 ### Non-functional requirements
 
 ### Security
