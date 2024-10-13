@@ -60,8 +60,6 @@ As this project operates on Azure, a pay-as-you-go platform, the solution must b
 5. Potential Risks:
 There are risks associated with the short timeline, scalability requirements, and the cost of Azure cloud services, which may impact the project's budget and success.
 
-### Team members 
-
 ## Software Requirements
 
 ### Functional requirements
