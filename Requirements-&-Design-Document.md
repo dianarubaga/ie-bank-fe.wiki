@@ -74,13 +74,7 @@ There are risks associated with the short timeline, scalability requirements, an
    - **Processing requirements**:  
      Execute queries to retrieve all account details. Implement error handling if the database is unreachable or not connected.
    - **Outputs**:  
-     Display the following account information:  
-     - Name  
-     - Account number  
-     - Account balance  
-     - Account currency  
-     - Account status  
-     - Actions available
+     Display the following account information: Must be able to view the all the account information: name, account number, account balance, account currency, account status, actions
 
 2. **Delete account**:
    - **Engineering algorithms and business rules**:  
