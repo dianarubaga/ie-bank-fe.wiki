@@ -243,3 +243,5 @@ To run the tests on the backend:
 python -m pytest -v --cov=iebank_api
 ```
 
+![](https://drive.google.com/file/d/1otoLGZtlL-40dPNhZrKIWV9wDMoUUcnW/view?usp=sharing)
+
