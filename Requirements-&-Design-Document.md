@@ -332,7 +332,8 @@ There are risks associated with the short timeline, scalability requirements, an
 
 ### Security
 
-1. **Data encryption**: All sensitive data should be encrypted both when the web application is at rest and when the data is in transit between databases, frontend (FE), and backend (BE), especially in a bank setting. This protects the user information to avoid data breaches. It should be in both the DEV, UAT, and PROD environments to ensure maximum security.
+1. **Data encryption**:
+ All sensitive data should be encrypted both when the web application is at rest and when the data is in transit between databases, frontend (FE), and backend (BE), especially in a bank setting. This protects the user information to avoid data breaches. It should be in both the DEV, UAT, and PROD environments to ensure maximum security.
    - a. Data in the DB: Use AES-256 encryption to protect all data stored in the Azure Database for PostgreSQL. This is applied automatically by the Azure service.
    - b. When data is being communicated:Use TLS 1.2 or higher for securing communication between the web app (frontend/backend) and the database.
 
@@ -376,7 +377,7 @@ There are risks associated with the short timeline, scalability requirements, an
    - b. Implement **Azure Load Balancer** to distribute traffic evenly across instances.
 
 5. **Maintenance and Monitoring**:  
-   Maintenance windows should be frequent and well-advertised to users, allowing them to plan accordingly. While availability is prioritized, maintenance is necessary to apply updates, patches, or upgrades to ensure the system's health.  
+Regular maintenance windows should be communicated to users in advance, ensuring they can plan accordingly. Maintenance is essential for applying updates, patches, and addressing potential issues before they cause serious problems. 
    - a. Use **Azure Monitor** and **Azure Application Insights** to track system performance and detect issues early.
 
 ### Recoverability
