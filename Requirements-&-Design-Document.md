@@ -244,3 +244,26 @@ python -m pytest -v --cov=iebank_api
 ```
 <img width="570" alt="Screenshot 2024-10-13 at 16 50 54" src="https://github.com/user-attachments/assets/f28e353a-5642-44f4-b4d4-73aaf65174b5">
 
+### The third test strategy I explored and deployed is UAT environment.
+
+Firstly, the UAT environment is an environment that has all the final version of the code and is used before the web-application is deployed, where the clients can see if the requirements are met and testing can be done on different functionalities. I deployed the UAT environment, and I ran multiple tests on functionalities that would be expected in the final production stage. Some of the tests I ran were:
+
+- **Created an account:** Adding country, name, and currency to see if they worked.
+- **Database check:** Checking if the accounts created, deleted, and edited were saved in the database.
+- **Delete an account:** Check if I can delete an account from the portal.
+- **Edit an account:** Check if I can edit an account from the portal.
+- **Check if homepage API:** See if the `/homepage` and `/accounts` endpoints work properly on both the frontend and the backend, and that they communicate with each other and the database.
+
+### UAT Links where I ran the tests:
+
+Using these links, you can test all the tests I ran, and they all worked:
+
+- **Backend:** [didi-be-uat](https://didi-be-uat.azurewebsites.net)
+- **Frontend:** [didi-fe-uat](https://didi-fe-uat.azurewebsites.net)
+
+### Tools used:
+
+The main tools I used to perform these tests are:
+
+- **Pytest:** Used for writing and running unit and functional tests.
+- **Flask Testing Client:** Used to test HTTP endpoints of the Flask API.
