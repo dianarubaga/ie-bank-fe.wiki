@@ -173,7 +173,7 @@ There are risks associated with the short timeline, scalability requirements, an
      Display search results or a message indicating no accounts found.
 
 10. **Generate Financial Reports**:
-   - **Engineering algorithms and business rules**:  
+- **Engineering algorithms and business rules**:  
      Generate financial reports based on account data.
    - **Sources of inputs**:  
      Manually inputted by the user: Date range, account selection, or other criteria set by the user.
