@@ -62,16 +62,38 @@ There are risks associated with the short timeline, scalability requirements, an
 
 ## Software Requirements
 
-### Functional requirements
+## Functional requirements
 
-<!-- TODO: describe 20 functional requirements. These requirements should describe high-level business functions performed by the system. Each requirement should be uniquely numbered and identified for traceability.  
-- Describe engineering algorithms and business rules to be used in general terms  
-- Describe sources of inputs (manual data entry, read files, etc.) 
-- Describe the range of validity of input and validation  
-- Describe any processing requirements: such as validity checks, sequence of operations, error handling, or responses to abnormal situations and degraded operations  
-- Describe the outputs required: such as report formats, plotting, etc. 
-- Requirements Traceability Matrix: A Requirements Traceability Matrix (RTM) helps track the requirements and features of the software throughout the software process.
--->
+1. **View all accounts Information**:
+   - **Engineering algorithms and business rules**:  
+     Fetch and display account details for all existing accounts.
+   - **Sources of inputs**:  
+     Data found from the backend database, no manual data entry.
+   - **Range of validity of input and validation**:  
+     Ensure that only active accounts are displayed. Deleted or deactivated accounts should not be shown.
+   - **Processing requirements**:  
+     Execute queries to retrieve all account details. Implement error handling if the database is unreachable or not connected.
+   - **Outputs**:  
+     Display the following account information:  
+     - Name  
+     - Account number  
+     - Account balance  
+     - Account currency  
+     - Account status  
+     - Actions available
+
+2. **Delete account**:
+   - **Engineering algorithms and business rules**:  
+     Delete the selected account from both the database and the frontend view.
+   - **Sources of inputs**:  
+     The account is selected by the user from the frontend (actions menu).
+   - **Range of validity of input and validation**:  
+     Ensure the account exists in both the database and frontend before attempting deletion.
+   - **Processing requirements**:  
+     Confirm the deletion with the user before proceeding. Check for any dependencies (e.g., outstanding balances). Implement error handling for failed deletion attempts.
+   - **Outputs**:  
+     Provide a confirmation message upon successful deletion or display an error message if deletion fails.
+
 
 ### Non-functional requirements
 
