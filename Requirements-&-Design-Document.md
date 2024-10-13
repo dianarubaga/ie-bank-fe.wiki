@@ -328,7 +328,7 @@ There are risks associated with the short timeline, scalability requirements, an
 | R19         | **Sort and Filter Accounts**     | Allow users to sort and filter accounts based on criteria such as balance, currency, and status.                                              | User-selected sorting and filtering criteria.                            | Ensure valid criteria are selected, such as balance range, currency, or status.                                | Query the database for accounts based on the selected criteria, handle errors if no matches are found.                           | Display sorted and filtered account information.                                          |
 | R20         | **Check Currency Support**       | Verify which currencies are supported by the account.                                                                                        | List of available currencies, displayed for user selection.              | Only display currencies supported by the bank (e.g., USD, EUR).                                                | Fetch supported currencies from the configuration file, handle errors if unsupported currencies are selected.                     | Display a list of supported currencies.                                                   |
 
-### Non-functional requirements
+## Non-functional requirements
 
 ### Security
 
