@@ -207,13 +207,11 @@ Describe the purpose of each environments and the components they are made of.
 
 ### Test plan
 
-# Testing Approaches
-
 Testing is super important when looking at web applications, as they must be tested systematically, for maintenance, and with different environments to ensure security and scalability. The testing must focus on functionality and unit testing, and cover the frontend, backend, database, and the infrastructure. The main testing strategies that I employed are unit and functional testing, along with creating a UAT (User Acceptance Testing) environment.
 
 ### Testing Approaches
 
-### Unit Testing
+#### 3.Unit Testing
 
 The first test strategy I explored and deployed is **unit testing**. I wrote multiple unit tests for specific instances within the model. For example, for the account model, these tests ensure that all the model properties are correctly set, loaded, deleted, or edited. The tests I created include:
 
@@ -225,7 +223,7 @@ The first test strategy I explored and deployed is **unit testing**. I wrote mul
 
 You can access all the unit tests [here](https://github.com/dianarubaga/ie-bank-be/blob/dianatestBE/tests/unit/test_model.py).
 
-### Functional Testing
+#### 2.Functional Testing
 
 The second test strategy I explored and deployed is **functional testing**. I wrote multiple functional tests to cover large parts of the system, understanding and testing how different components interact with each other and ensuring the system as a whole works. I tested the API endpoints responsible for CRUD operations (Create, Read, Update, Delete) on the account models that were edited.
 
@@ -237,14 +235,14 @@ The second test strategy I explored and deployed is **functional testing**. I wr
 
 You can access all the functional tests [here](https://github.com/dianarubaga/ie-bank-be/blob/dianatestBE/tests/functional/test_routes.py).
 
-### Results
+##### Results for the tests unit and functional
 To run the tests on the backend:
 ```bash
 python -m pytest -v --cov=iebank_api
 ```
 <img width="570" alt="Screenshot 2024-10-13 at 16 50 54" src="https://github.com/user-attachments/assets/f28e353a-5642-44f4-b4d4-73aaf65174b5">
 
-### The third test strategy I explored and deployed is UAT environment.
+#### 3.The third test strategy I explored and deployed is UAT environment.
 
 Firstly, the UAT environment is an environment that has all the final version of the code and is used before the web-application is deployed, where the clients can see if the requirements are met and testing can be done on different functionalities. I deployed the UAT environment, and I ran multiple tests on functionalities that would be expected in the final production stage. Some of the tests I ran were:
 
@@ -254,14 +252,14 @@ Firstly, the UAT environment is an environment that has all the final version of
 - **Edit an account:** Check if I can edit an account from the portal.
 - **Check if homepage API:** See if the `/homepage` and `/accounts` endpoints work properly on both the frontend and the backend, and that they communicate with each other and the database.
 
-### UAT Links where I ran the tests:
+UAT Links where I ran the tests:
 
 Using these links, you can test all the tests I ran, and they all worked:
 
 - **Backend:** [didi-be-uat](https://didi-be-uat.azurewebsites.net)
 - **Frontend:** [didi-fe-uat](https://didi-fe-uat.azurewebsites.net)
 
-### Tools used:
+#### Tools used:
 
 The main tools I used to perform these tests are:
 
