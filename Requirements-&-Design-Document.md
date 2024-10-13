@@ -211,7 +211,7 @@ Testing is super important when looking at web applications, as they must be tes
 
 ### Testing Approaches
 
-#### 3.Unit Testing
+#### 1.Unit Testing
 
 The first test strategy I explored and deployed is **unit testing**. I wrote multiple unit tests for specific instances within the model. For example, for the account model, these tests ensure that all the model properties are correctly set, loaded, deleted, or edited. The tests I created include:
 
