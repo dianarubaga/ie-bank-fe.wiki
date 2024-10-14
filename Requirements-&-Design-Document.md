@@ -492,9 +492,8 @@ Regular maintenance windows should be communicated to users in advance, ensuring
 | **Preconditions**   | The user must be logged in and have one or more active accounts.                                                                                                  |
 | **Postconditions**  | The user can view detailed information for the selected account.                                                                                                  |
 | **Business Rules**  | - Only active accounts can be viewed. <br> - The system must display accurate and up-to-date account details.                                                     |
+![IMG_05604BB3425F-1](https://github.com/user-attachments/assets/8e98f232-7393-40e7-b1e4-d6dbeec768b5)
 
-
-#### Use Case 2: Make a Transfer
 
 ### Use Case 2: Delete Account
 
