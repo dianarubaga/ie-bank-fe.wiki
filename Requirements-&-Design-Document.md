@@ -524,7 +524,7 @@ Regular maintenance windows should be communicated to users in advance, ensuring
 | **Postconditions**    | A new account is created, and the system stores the information in the database. |
 | **Business Rules**    | - All required fields must be valid and filled.<br>- Currency must be ISO-compliant.<br>- The system must generate unique account numbers.<br>- An error message should be displayed if account creation fails. |
 
-![General Notes](https://github.com/user-attachments/assets/8a05306b-446e-4df7-b9fe-1e0384842fb3)
+<img width="476" alt="Screenshot 2024-10-14 at 21 19 02" src="https://github.com/user-attachments/assets/1698c796-4ede-4431-92d5-0c21f1995ffe">
 
 ### Entity relationship diagram
 <img width="333" alt="Screenshot 2024-10-14 at 12 36 50" src="https://github.com/user-attachments/assets/6d28eaea-bdb9-4272-92a3-9b79a9cb2f2d">
@@ -558,6 +558,7 @@ There should be a mockup for every different view in the application
 
 <img width="678" alt="Screenshot 2024-10-14 at 20 53 30" src="https://github.com/user-attachments/assets/992d5252-420d-48d0-b578-14851a8a488c">
 
+The user interface of a bank application is shown in the mockups. A button on the homepage invites the user to "view accounts," and the accounts page shows account information in a table with options to "edit" and "delete." The blue colour enhances the visual identity and is compatible with the university's logo, and the font chosen (TIMES NEW ROMAN) build trust as it is serious and formal as this platform will be dealing with important and sensitive situations and information.   
 
 ### Environments design
 
