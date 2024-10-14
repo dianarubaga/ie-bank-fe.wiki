@@ -458,24 +458,24 @@ Regular maintenance windows should be communicated to users in advance, ensuring
 
 1. **Automated monitoring and Alerts**:  
    System must have automated alerting and monitoring to detect any issue in the application. Continuous checks to system health and if there are issues they are reported to the team instantly.  
-   - **Log Analytics in Azure Monitor** allows for deep-dive diagnostics.  
-   - **Azure Monitor** and **Azure Application Insights**.
+   - a. **Log Analytics in Azure Monitor** allows for deep-dive diagnostics.  
+   - b. **Azure Monitor** and **Azure Application Insights**.
 
 2. **Patch management and system updates**:  
    Must have regular patches and updates applied to ensure the system remains secure, reliable, and performant. Making sure that system is up to date, with the latest patches and bug fixes. Schedule regular update windows, ideally during off-peak hours, to apply critical patches without interrupting service. This should be done on DEV and UAT as they are used to test patches before rolling them out to PROD.  
-   - Use **Azure Update Management** to automate patching for both the app services and the underlying infrastructure, such as virtual machines and databases.
+   - a. Use **Azure Update Management** to automate patching for both the app services and the underlying infrastructure, such as virtual machines and databases.
 
 3. **Incident support**:  
    There should be an incident management process for when problems arise, they can be resolved quickly and efficiently, while building a report for future meetings.  
-   - **Azure Service Health** provides personalised alerts and guidance when Azure service issues like outages affect your application.  
-   - **Azure Monitor Alerts** notify the support team.
+   - a. **Azure Service Health** provides personalised alerts and guidance when Azure service issues like outages affect your application.  
+   -b.  **Azure Monitor Alerts** notify the support team.
 
 4. **Performance Optimization and Scaling Support**:  
    The system must be capable of handling increased user demand, ensuring optimal performance without manual intervention. Keeps the system performance even during peak traffic periods, reducing the need for manual scaling and increasing user satisfaction.
 
 5. **User Support and Documentation**:  
    Self-service tools and a chatbot for helpdesk and a robust support process to assist users with common system issues or inquiries. Used in a PROD environment.  
-   - Provide an **Azure Knowledge Base** or FAQ section to document common issues, best practices, and troubleshooting steps for users.
+   - a. Provide an **Azure Knowledge Base** or FAQ section to document common issues, best practices, and troubleshooting steps for users.
 
 ## Software modelling
 
