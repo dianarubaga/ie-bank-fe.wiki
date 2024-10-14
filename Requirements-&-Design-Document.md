@@ -547,22 +547,17 @@ Regular maintenance windows should be communicated to users in advance, ensuring
 
 ### Infrastructure Architecture design
 
-<!-- TODO: Draw a diagram that depicts the infrastructure architecture design of the system for each environment. Below, provide a description of all the necessary components, include a description of the configuration that will be enabled for each infrastructure component.
-
-Reference links:
-•⁠  ⁠Basic web application: https://learn.microsoft.com/en-us/azure/architecture/web-apps/app-service/architectures/basic-web-app
-•⁠  ⁠Scalable web and mobile applications using Azure Database for PostgreSQL: https://learn.microsoft.com/en-us/azure/architecture/solution-ideas/articles/scalable-web-and-mobile-applications-using-azure-database-for-postgresql
-•⁠  ⁠Azure Well-Architected Framework perspective on Azure App Service (Web Apps): https://learn.microsoft.com/en-us/azure/well-architected/service-guides/app-service-web-apps
-•⁠  ⁠Azure Well-Architected Framework review - Azure Database for PostgreSQL: https://learn.microsoft.com/en-us/azure/well-architected/service-guides/postgresql
-•⁠  ⁠Azure App Service: https://learn.microsoft.com/en-us/azure/app-service/overview
-•⁠  ⁠Azure Database for PostgreSQL: https://learn.microsoft.com/en-us/azure/postgresql/flexible-server/service-overview
--->
+<img width="1182" alt="Screenshot 2024-10-14 at 20 40 55" src="https://github.com/user-attachments/assets/4f68c133-ca46-45a5-b8f7-60f8077fb659">
 
 ### GUI mockups
 <!-- TODO: Provide sketches of how the User Interface would be structured, along with any styling details(fonts, color palette, etc).
 
 There should be a mockup for every different view in the application
 -->
+<img width="826" alt="Screenshot 2024-10-14 at 20 41 51" src="https://github.com/user-attachments/assets/916f6335-6e68-4f1d-97f7-fe8d0a27ccbf">
+
+<img width="678" alt="Screenshot 2024-10-14 at 20 53 30" src="https://github.com/user-attachments/assets/992d5252-420d-48d0-b578-14851a8a488c">
+
 
 ### Environments design
 
