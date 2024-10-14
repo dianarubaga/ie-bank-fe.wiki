@@ -494,6 +494,29 @@ Regular maintenance windows should be communicated to users in advance, ensuring
 | **Business Rules**  | - Only active accounts can be viewed. <br> - The system must display accurate and up-to-date account details.                                                     |
 
 
+### Use Case 2: Make a Transfer
+
+| **Use Case Name**     | Make a Transfer |
+|-----------------------|-----------------|
+| **Summary**           | The user transfers funds between two accounts, ensuring that both accounts are valid and sufficient balance is available in the sending account. |
+| **Basic Flow**        | 1. The user selects the option to transfer funds.<br>2. The system requests the user to enter the sending account number, receiving account number, and amount.<br>3. The user enters the requested information.<br>4. The system validates the sending and receiving account details.<br>5. The system checks that the sending account has sufficient funds.<br>6. If valid, the system completes the transfer and updates both accounts.<br>7. The user is notified of the successful transfer. |
+| **Alternative Flows** | - If the sending account has insufficient funds, the system displays an error and the user is asked to enter a smaller amount.<br>- If the receiving account is invalid, the system displays an error message and prompts the user to re-enter the account details. |
+| **Extension Points**  | Validate Accounts |
+| **Preconditions**     | The user must be logged in and have valid accounts. |
+| **Postconditions**    | The transfer is recorded, and the account balances are updated accordingly. |
+| **Business Rules**    | - Transfers can only occur between valid accounts.<br>- The sending account must have sufficient funds.<br>- A fee may be applied to transfers, depending on account types. |
+
+### Use Case3: Create User Account
+
+| **Use Case Name**     | Create User Account |
+|-----------------------|---------------------|
+| **Summary**           | The user creates a new account, entering all necessary details, and the system stores the account information in the database after validation. |
+| **Basic Flow**        | 1. The user selects the option to create a new account.<br>2. The system requests details such as account name, currency, and country.<br>3. The user provides the required information.<br>4. The system validates the inputs.<br>5. The system checks for duplicate account numbers.<br>6. If valid, the system generates a unique account number and stores the account in the database.<br>7. The user receives a confirmation message. |
+| **Alternative Flows** | - If any required fields are missing or invalid, the system displays an error message and asks the user to re-enter the information.<br>- If the account number already exists, the system notifies the user and requests a different account name or currency. |
+| **Extension Points**  | Validate Input |
+| **Preconditions**     | The user must be authorized to create an account. |
+| **Postconditions**    | A new account is created, and the system stores the information in the database. |
+| **Business Rules**    | - All required fields must be valid and filled.<br>- Currency must be ISO-compliant.<br>- The system must generate unique account numbers.<br>- An error message should be displayed if account creation fails. |
 
 ### Entity relationship diagram
 
