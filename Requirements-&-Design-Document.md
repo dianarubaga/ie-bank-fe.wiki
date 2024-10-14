@@ -519,8 +519,7 @@ Regular maintenance windows should be communicated to users in advance, ensuring
 | **Business Rules**    | - All required fields must be valid and filled.<br>- Currency must be ISO-compliant.<br>- The system must generate unique account numbers.<br>- An error message should be displayed if account creation fails. |
 
 ### Entity relationship diagram
-
-<!-- TODO: Add an entity relationship diagram that represents the data model of the system. -->
+<img width="333" alt="Screenshot 2024-10-14 at 12 36 50" src="https://github.com/user-attachments/assets/6d28eaea-bdb9-4272-92a3-9b79a9cb2f2d">
 
 ### Data flow diagram
 
