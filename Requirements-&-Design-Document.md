@@ -518,6 +518,8 @@ Regular maintenance windows should be communicated to users in advance, ensuring
 | **Postconditions**    | A new account is created, and the system stores the information in the database. |
 | **Business Rules**    | - All required fields must be valid and filled.<br>- Currency must be ISO-compliant.<br>- The system must generate unique account numbers.<br>- An error message should be displayed if account creation fails. |
 
+![General Notes](https://github.com/user-attachments/assets/8a05306b-446e-4df7-b9fe-1e0384842fb3)
+
 ### Entity relationship diagram
 <img width="333" alt="Screenshot 2024-10-14 at 12 36 50" src="https://github.com/user-attachments/assets/6d28eaea-bdb9-4272-92a3-9b79a9cb2f2d">
 
