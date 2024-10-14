@@ -382,39 +382,54 @@ Regular maintenance windows should be communicated to users in advance, ensuring
 
 ### Recoverability
 
-1. **Backup and Restoration**:  
-   The system must have a robust backup mechanism to allow for data restoration in case of system failure. Backups should occur regularly to ensure minimal data loss when a disaster strikes.  
-   - a. Use **Azure Database for PostgreSQL's automated backup** features.  
-   - b. Regularly test the backup and restoration processes in both UAT and PROD environments.
+1. **Backup and restoration**:  
+   The system must have a good backup mechanism to allow for data restoration in case of a system failure. Backups should occur regularly, ensuring minimal data loss when a disaster strikes.  
+   - Use **Azure Database for PostgreSQL's** automated backup features  
+   - Regularly test the backup and restoration processes in UAT and PROD environments
 
-2. **System Failover**:  
-   In case of failure, the system should be able to failover to a secondary location and instance to minimize downtime.  
-   - a. Set up **Azure Site Recovery** for the web application to replicate data.  
-   - b. Ensure that **Azure Database for PostgreSQL Flexible Server** is configured for high availability and failover support.
+2. **System failover**:  
+   In case of failure, the system should be able to failover to a secondary location and instance to minimise downtime.  
+   - Set up **Azure Site Recovery** for the web application to replicate  
+   - Ensure that the **Azure Database for PostgreSQL Flexible Server** is configured properly
 
-3. **Downtime Minimization**:  
-   In the event of system failure, downtime should be minimized to ensure the application is brought back online quickly.  
-   - a. Use **Azure App Service Availability Zones** to replicate the application across multiple locations.  
-   - b. Implement automatic service restarts in case of failure detection.
+3. **Downtime minimization**:  
+   In the event of a system failure, the downtime should be minimised to ensure that the application is back online.  
+   - **Azure App Service Availability Zones** to replicate the application  
+   - Automatic service restarts in case of failure detection
 
-4. **Incident Response and Recovery Testing**:  
-   Regular testing of the system's disaster recovery plan must be conducted to ensure that the plan is effective and works in case of real issues.  
-   - a. Conduct scheduled disaster recovery drills to simulate and test the disaster recovery plan.  
-   - b. Use **Azure Monitor** and **Azure Application Insights** to track incidents and system performance.
+4. **Incident response and Recovery test**:  
+   Regular testing of the system's disaster recovery plan must be done, so that in case of issue, the plan works and is effective.  
+   - Conduct scheduled disaster recovery drills to act as if the plan needs to be tested  
+   - Implement **Azure Monitor** and **Azure Application Insights** to track incidents
 
-5. **Documentation and Automation**:  
-   Maintain detailed disaster recovery documentation and implement automated processes to reduce human error and ensure swift issue resolution.  
-   - a. Document the complete recovery process, including actions taken to resolve errors.  
-   - b. Automate aspects of the recovery process using **Azure Automation** to reduce manual intervention and potential errors.  
+5. **Documentation and automation**:  
+   Detailed disaster recovery documentation and automated processes, so in case there is an issue, it is processed and solved for next time this issue happens and will be integrated in the following recovery test.  
+   - Document the complete recovery process, what was done to solve the error  
+   - Automate aspects of the recovery process to reduce human error, and other errors. Do this by using **Azure Automation**
 
 
 ### Business Continuity
 
-<!-- TODO: describe 5 non functional requirements for business continuity, which is the ability of an organization to maintain essential functions during, as well as after, a disaster has occurred. Business continuity aims to minimize the impact of a disaster on the organization.
+1. **Continuity of Operations**:  
+   The system must be able to maintain the continuity of operations, ensuring that users are minimally affected and there is no disruption on the business functions. This can be done with the techniques I mentioned above.
 
-Reference links:
-- Business Continuity Management Program: https://learn.microsoft.com/en-us/azure/reliability/business-continuity-management-program
--->
+2. **Communication and Incident reports**:  
+   There must be an easy and fast way to communicate with different team members and stakeholders in case of an incident, to plan for the next steps.  
+   - a. Azure Monitor to detect and alert key personnel of potential issues.
+
+3. **Minimal impact on Customer facing services**:  
+   The frontend of the application must face minimal disruptions during disasters, to keep face and portray confidence to the user, thus not impacting the business side.  
+   - a.Use Azure Traffic Manager to route traffic to alternative servers or regions during service interruptions.
+
+4. **Recovery Time Objective (RTO) and Recovery Point Objective (RPO)**:  
+   The system must have a defined RTO and RPO to minimise downtime and data loss during a disaster. For this system, the RTO is set to 30 minutes, and the RPO is set to 15 minutes.
+
+5. **Regular testing**:  
+   Regular business continuity drills must be conducted to ensure that the organisation is prepared to handle disasters and can recover essential functions within the defined RTO and RPO.  
+   - a.Schedule and perform business continuity tests every quarter to simulate disaster scenarios, ensuring that all systems can maintain essential operations and recover as expected.  
+   - b.Use Azure Automation to streamline continuity processes.
+
+
 
 ### Cost management
 
