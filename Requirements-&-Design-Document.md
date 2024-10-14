@@ -456,16 +456,26 @@ Regular maintenance windows should be communicated to users in advance, ensuring
 
 ### System maintenance and support
 
-<!-- TODO: describe 5 non functional requirements for system maintenance and support, which is the process of maintaining and supporting the system for end users in production. System maintenance and support aims to minimize the time and effort required to maintain and support the system.
+1. **Automated monitoring and Alerts**:  
+   System must have automated alerting and monitoring to detect any issue in the application. Continuous checks to system health and if there are issues they are reported to the team instantly.  
+   - **Log Analytics in Azure Monitor** allows for deep-dive diagnostics.  
+   - **Azure Monitor** and **Azure Application Insights**.
 
-Reference links:
-- Azure Monitor overview: https://learn.microsoft.com/en-us/azure/azure-monitor/overview
-- Azure Application Insights overview: https://learn.microsoft.com/en-us/azure/azure-monitor/app/app-insights-overview
-- Overview of Log Analytics in Azure Monitor: https://learn.microsoft.com/en-us/azure/azure-monitor/logs/log-analytics-overview
-- Apply design principles and advanced operations: https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/manage/design-principles
-- Workload operations in cloud management: https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/manage/considerations/workload
+2. **Patch management and system updates**:  
+   Must have regular patches and updates applied to ensure the system remains secure, reliable, and performant. Making sure that system is up to date, with the latest patches and bug fixes. Schedule regular update windows, ideally during off-peak hours, to apply critical patches without interrupting service. This should be done on DEV and UAT as they are used to test patches before rolling them out to PROD.  
+   - Use **Azure Update Management** to automate patching for both the app services and the underlying infrastructure, such as virtual machines and databases.
 
--->
+3. **Incident support**:  
+   There should be an incident management process for when problems arise, they can be resolved quickly and efficiently, while building a report for future meetings.  
+   - **Azure Service Health** provides personalised alerts and guidance when Azure service issues like outages affect your application.  
+   - **Azure Monitor Alerts** notify the support team.
+
+4. **Performance Optimization and Scaling Support**:  
+   The system must be capable of handling increased user demand, ensuring optimal performance without manual intervention. Keeps the system performance even during peak traffic periods, reducing the need for manual scaling and increasing user satisfaction.
+
+5. **User Support and Documentation**:  
+   Self-service tools and a chatbot for helpdesk and a robust support process to assist users with common system issues or inquiries. Used in a PROD environment.  
+   - Provide an **Azure Knowledge Base** or FAQ section to document common issues, best practices, and troubleshooting steps for users.
 
 ## Software modelling
 
