@@ -481,22 +481,19 @@ Regular maintenance windows should be communicated to users in advance, ensuring
 
 ### Use Case and Sequential model
 
-<!-- TODO: Add at least 3 use case and sequence diagram/s and explain each use case. This sample table can be useful to qualify each use case.
+#### Use Case 1: View Account Information
 
-| Use Case Name | Register User |
-| --- | --- |
-| Summary | In order to get personalized or restricted information, place orders or do other specialized transactions a new user must register a username and password.
-| Basic Flow |  <ol><li> The use case start when a user indicates that he wants to register.</li><li>The system requests a username and password.</li><li>The user enters a username and password.</li><li>The system checks that the username does not duplicate any existing registered usernames.</li><li>The system requests a name (*), street, city, state, zipcode(*), phone and email address. Items marked by (*) are required.</li><li>The user enters the information.</li><li>The system determines the user's location and access level and stores all user information.</li><li>The system executes use case Register Preferences.</li><li>The system starts a login session and displays a welcome message based on the user's preferences.</li></ol>
-| Alternative Flows | <ul><li>Step 4: If the username duplicates an existing username the system displays a message and the use case goes back to step 2.</li><li>Step 5: If the user does not enter a required field, a message is displayed and the use case repeats step 4.
-| Extension Points | Register Preferences
-| Preconditions | none |
-| Postconditions | The user can now obtain data and perform functions according to his registered access level.
-| Business Rules | <ul><li>A registered user's location is the SBE location nearest his zip code.</li><li>Access levels are</li><ul><li>0: A user can access only data classification 0</li><li>1: The user can access data classification <= 1</li><li>2: The user can access data classification <= 2</li></ul></li></ul><br/>The default access level is 0
+| **Use Case Name**   | View Account Information                                                                                                                                         |
+|---------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Summary**         | The user requests to view the details of their accounts, including balance, recent transactions, and other account details.                                        |
+| **Basic Flow**      | 1. The user selects the "View Accounts" option. <br> 2. The system displays a list of all the user's accounts. <br> 3. The user selects an account to view details. <br> 4. The system retrieves and displays the account details, including balance, recent transactions, and account status. |
+| **Alternative Flows** | - If no accounts exist for the user, the system displays a message indicating no accounts are available. <br> - If an error occurs while retrieving the details, the system prompts the user to try again later. |
+| **Extension Points**| Retrieve Transaction History                                                                                                                                     |
+| **Preconditions**   | The user must be logged in and have one or more active accounts.                                                                                                  |
+| **Postconditions**  | The user can view detailed information for the selected account.                                                                                                  |
+| **Business Rules**  | - Only active accounts can be viewed. <br> - The system must display accurate and up-to-date account details.                                                     |
 
-Reference links:
-- Visual paradigm: https://online.visual-paradigm.com/app/diagrams/
 
--->
 
 ### Entity relationship diagram
 
