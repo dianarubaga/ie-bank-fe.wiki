@@ -496,15 +496,20 @@ Regular maintenance windows should be communicated to users in advance, ensuring
 
 #### Use Case 2: Make a Transfer
 
-| **Use Case Name**     | Make a Transfer |
-|-----------------------|-----------------|
-| **Summary**           | The user transfers funds between two accounts, ensuring that both accounts are valid and sufficient balance is available in the sending account. |
-| **Basic Flow**        | 1. The user selects the option to transfer funds.<br>2. The system requests the user to enter the sending account number, receiving account number, and amount.<br>3. The user enters the requested information.<br>4. The system validates the sending and receiving account details.<br>5. The system checks that the sending account has sufficient funds.<br>6. If valid, the system completes the transfer and updates both accounts.<br>7. The user is notified of the successful transfer. |
-| **Alternative Flows** | - If the sending account has insufficient funds, the system displays an error and the user is asked to enter a smaller amount.<br>- If the receiving account is invalid, the system displays an error message and prompts the user to re-enter the account details. |
-| **Extension Points**  | Validate Accounts |
+### Use Case 2: Delete Account
+
+| **Use Case Name**     | Delete Account |
+|-----------------------|----------------|
+| **Summary**           | The user deletes an account, ensuring that the account exists and no active balance is remaining before the deletion. |
+| **Basic Flow**        | 1. The user selects the option to delete an account.<br>2. The system requests the user to enter the account number of the account to be deleted.<br>3. The user enters the account number.<br>4. The system checks if the account exists and if the balance is zero.<br>5. If valid, the system deletes the account and updates the database.<br>6. The user is notified of the successful deletion. |
+| **Alternative Flows** | - If the account does not exist, the system displays an error message and prompts the user to re-enter the account details.<br>- If the account has a non-zero balance, the system displays an error and prompts the user to transfer or withdraw the remaining balance. |
+| **Extension Points**  | Validate Account |
 | **Preconditions**     | The user must be logged in and have valid accounts. |
-| **Postconditions**    | The transfer is recorded, and the account balances are updated accordingly. |
-| **Business Rules**    | - Transfers can only occur between valid accounts.<br>- The sending account must have sufficient funds.<br>- A fee may be applied to transfers, depending on account types. |
+| **Postconditions**    | The account is deleted, and the account list is updated accordingly. |
+| **Business Rules**    | - Only valid accounts can be deleted.<br>- The account balance must be zero before deletion. |
+![IMG_F77D4BDFFF79-1](https://github.com/user-attachments/assets/742d6e25-1039-4e27-9205-24337554739a)
+
+
 
 #### Use Case3: Create User Account
 
