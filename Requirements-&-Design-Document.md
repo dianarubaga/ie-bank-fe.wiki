@@ -429,17 +429,30 @@ Regular maintenance windows should be communicated to users in advance, ensuring
    - a.Schedule and perform business continuity tests every quarter to simulate disaster scenarios, ensuring that all systems can maintain essential operations and recover as expected.  
    - b.Use Azure Automation to streamline continuity processes.
 
-
-
 ### Cost management
 
-<!-- TODO: describe 5 non functional requirements for cost management, which is the process of planning and controlling the budget of a project or business. Cost management aims to minimize the cost of the project or business.
+1. **Cost optimization**:  
+   The web application must be designed to optimise resource allocation based on traffic flow, ensuring that the cost is low, while trying to maintain performance. For example scaling down during periods of low usage to, expenses are decreased.  
+   - a.Use **Azure App Service Autoscale**, which allows the system to scale dynamically based on the real-time demand on the web application.  
+   - b.As the connection with **Azure**, and timing this should be employed in all Environment to control spending.
 
-Reference links:
-- Gets started: Manage cloud costs: https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/get-started/manage-costs
-- Azure App Service: https://azure.microsoft.com/en-us/pricing/details/app-service/linux
-- PostgreSQL: https://azure.microsoft.com/en-us/pricing/details/postgresql/flexible-server/
--->
+2. **Cost Monitoring and Alerts**:  
+   Must keep an eye on the real-time cost, so that unexpected increases in cost can be managed accordingly. Having specific thresholds that must alert when surpassed with:  
+   - a.**Azure Cost Management and Billing** should be used to provide detailed visibility into resource consumption and costs.  
+   - b.Additionally, reporting tools within **Azure** should be used to review historical spending trends and adjust forecasts.
+
+3. **Resource tagging for cost Allocation**:  
+   To keep within budget and allow for cost tracking seeing exactly what is spent where, all resources should must be tagged.  
+   - a. **Azure Resource Tagging** will allow granular tracking of expenses, providing insights into which parts of the business are consuming the most resources.
+
+4. **Reserved instances and spot pricing**:  
+   When you have known workloads that will be needed, reserved instances must be done, which is a cheaper way to get resources for long compared to pay-as-you-go methods.  
+   - a. At times **Azure** sells unused resources for a lower price, within spot pricing.  
+   - b. **Azure Reserved Instances** should be leveraged to lock in lower rates for long-term resource commitments.
+
+5. **Regular Cost reviews**:  
+   Periodic reviews should be done to better understand cost management of the project, performance, resource usage and analyse cloud spending. This can lead to finding ways to diminish the cost if a resource is not being used at its full capacity, adjusting based on traffic flow and adopting cost-saving measures.  
+   - a. **Azure Advisor** should be used to identify all these changes.
 
 ### System maintenance and support
 
