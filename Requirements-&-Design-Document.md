@@ -382,13 +382,31 @@ Regular maintenance windows should be communicated to users in advance, ensuring
 
 ### Recoverability
 
-<!-- TODO: describe 5 non functional requirements for system recoverability, which is the ability to restore the system to a specified operational level after a disaster or other failure. Recoverability aims to minimize the time and data lost during a system failure.
+1. **Backup and Restoration**:  
+   The system must have a robust backup mechanism to allow for data restoration in case of system failure. Backups should occur regularly to ensure minimal data loss when a disaster strikes.  
+   - a. Use **Azure Database for PostgreSQL's automated backup** features.  
+   - b. Regularly test the backup and restoration processes in both UAT and PROD environments.
 
-Reference links:
-- Disaster recovery overview: https://learn.microsoft.com/en-us/azure/reliability/disaster-recovery-overview
-- Azure App Service: https://learn.microsoft.com/en-us/azure/reliability/reliability-app-service?tabs=cli#availability-zone-support
-- PostgreSQL: https://learn.microsoft.com/en-us/azure/reliability/reliability-postgresql-flexible-server
--->
+2. **System Failover**:  
+   In case of failure, the system should be able to failover to a secondary location and instance to minimize downtime.  
+   - a. Set up **Azure Site Recovery** for the web application to replicate data.  
+   - b. Ensure that **Azure Database for PostgreSQL Flexible Server** is configured for high availability and failover support.
+
+3. **Downtime Minimization**:  
+   In the event of system failure, downtime should be minimized to ensure the application is brought back online quickly.  
+   - a. Use **Azure App Service Availability Zones** to replicate the application across multiple locations.  
+   - b. Implement automatic service restarts in case of failure detection.
+
+4. **Incident Response and Recovery Testing**:  
+   Regular testing of the system's disaster recovery plan must be conducted to ensure that the plan is effective and works in case of real issues.  
+   - a. Conduct scheduled disaster recovery drills to simulate and test the disaster recovery plan.  
+   - b. Use **Azure Monitor** and **Azure Application Insights** to track incidents and system performance.
+
+5. **Documentation and Automation**:  
+   Maintain detailed disaster recovery documentation and implement automated processes to reduce human error and ensure swift issue resolution.  
+   - a. Document the complete recovery process, including actions taken to resolve errors.  
+   - b. Automate aspects of the recovery process using **Azure Automation** to reduce manual intervention and potential errors.  
+
 
 ### Business Continuity
 
