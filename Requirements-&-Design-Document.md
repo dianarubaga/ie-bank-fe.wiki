@@ -523,6 +523,11 @@ Regular maintenance windows should be communicated to users in advance, ensuring
 
 ### Data flow diagram
 
+#### Data Flow Level 0 DFD (Context Diagram)
+<img width="633" alt="Screenshot 2024-10-14 at 17 30 16" src="https://github.com/user-attachments/assets/2d728680-1337-4917-8af3-15ad671924e7">
+
+#### Data Flow Level 1 DFD (Decomposing the Main Process)
+
 <!-- TODO: Add a data flow diagram that represents the data flow of the system. -->
 
 ## Design
