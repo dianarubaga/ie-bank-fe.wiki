@@ -507,6 +507,7 @@ Regular maintenance windows should be communicated to users in advance, ensuring
 | **Preconditions**     | The user must be logged in and have valid accounts. |
 | **Postconditions**    | The account is deleted, and the account list is updated accordingly. |
 | **Business Rules**    | - Only valid accounts can be deleted.<br>- The account balance must be zero before deletion. |
+
 ![IMG_F77D4BDFFF79-1](https://github.com/user-attachments/assets/742d6e25-1039-4e27-9205-24337554739a)
 
 
