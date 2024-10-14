@@ -494,7 +494,7 @@ Regular maintenance windows should be communicated to users in advance, ensuring
 | **Business Rules**  | - Only active accounts can be viewed. <br> - The system must display accurate and up-to-date account details.                                                     |
 
 
-### Use Case 2: Make a Transfer
+#### Use Case 2: Make a Transfer
 
 | **Use Case Name**     | Make a Transfer |
 |-----------------------|-----------------|
@@ -506,7 +506,7 @@ Regular maintenance windows should be communicated to users in advance, ensuring
 | **Postconditions**    | The transfer is recorded, and the account balances are updated accordingly. |
 | **Business Rules**    | - Transfers can only occur between valid accounts.<br>- The sending account must have sufficient funds.<br>- A fee may be applied to transfers, depending on account types. |
 
-### Use Case3: Create User Account
+#### Use Case3: Create User Account
 
 | **Use Case Name**     | Create User Account |
 |-----------------------|---------------------|
