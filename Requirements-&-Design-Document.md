@@ -615,15 +615,30 @@ python -m pytest -v --cov=iebank_api
 ```
 <img width="570" alt="Screenshot 2024-10-13 at 16 50 54" src="https://github.com/user-attachments/assets/f28e353a-5642-44f4-b4d4-73aaf65174b5">
 
-#### 3.The third test strategy I explored and deployed is UAT environment.
+### 3. The third test strategy I explored was DEV and UAT environment.
 
-Firstly, the UAT environment is an environment that has all the final version of the code and is used before the web-application is deployed, where the clients can see if the requirements are met and testing can be done on different functionalities. I deployed the UAT environment, and I ran multiple tests on functionalities that would be expected in the final production stage. Some of the tests I ran were:
+Firstly, the **DEV environment** is the development environment where the application is continuously developed and tested. I deployed the DEV environment to test new features and bug fixes, ensuring that everything worked correctly before promoting the code to UAT. Some of the tests I ran were:
 
 - **Created an account:** Adding country, name, and currency to see if they worked.
 - **Database check:** Checking if the accounts created, deleted, and edited were saved in the database.
-- **Delete an account:** Check if I can delete an account from the portal.
-- **Edit an account:** Check if I can edit an account from the portal.
-- **Check if homepage API:** See if the `/homepage` and `/accounts` endpoints work properly on both the frontend and the backend, and that they communicate with each other and the database.
+- **Delete an account:** Checking if I can delete an account from the portal.
+- **Edit an account:** Checking if I can edit an account from the portal.
+- **Check if homepage API:** Seeing if the `/homepage` and `/accounts` endpoints work properly on both the frontend and the backend, and that they communicate with each other and the database.
+
+Additionally, I updated and configured the **GitHub workflow conditions** to align with the **GitHub flow** and **Git feature branch** workflow strategies:
+
+- The **Development environment** will run on any branch.
+- The **UAT environment** will run on a pull request to the main branch and on the main branch itself.
+
+I also included the ability to manually trigger workflows to ensure flexibility when testing is needed outside of these automatic conditions.
+
+The **UAT environment** is used before the web application is deployed, allowing clients to verify that all requirements are met and test different functionalities. I deployed the UAT environment and ran multiple tests on functionalities expected in the final production stage. Some of the tests I ran were:
+
+- **Created an account:** Adding country, name, and currency to see if they worked.
+- **Database check:** Checking if the accounts created, deleted, and edited were saved in the database.
+- **Delete an account:** Checking if I can delete an account from the portal.
+- **Edit an account:** Checking if I can edit an account from the portal.
+- **Check if homepage API:** Seeing if the `/homepage` and `/accounts` endpoints work properly on both the frontend and the backend, and that they communicate with each other and the database.
 
 UAT Links where I ran the tests:
 
@@ -631,6 +646,13 @@ Using these links, you can test all the tests I ran, and they all worked:
 
 - **Backend:** [didi-be-uat](https://didi-be-uat.azurewebsites.net)
 - **Frontend:** [didi-fe-uat](https://didi-fe-uat.azurewebsites.net)
+
+DEV Links where I ran the tests:
+
+Using these links, you can test all the tests I ran, and they all worked:
+
+- **Backend:** [didi-be-dev](https://didi-be-dev.azurewebsites.net)
+- **Frontend:** [didi-fe-dev](https://didi-fe-dev.azurewebsites.net)
 
 #### Tools used:
 
