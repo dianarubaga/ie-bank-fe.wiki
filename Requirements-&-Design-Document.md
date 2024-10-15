@@ -564,10 +564,32 @@ The user interface of a bank application is shown in the mockups. A button on th
 
 ### Environments design
 
-<!-- TODO: Describe the environments the proposed system requires: local development environment, cloud  development environment and user acceptance test environment.
+The proposed system requires three main environments: local development environment, cloud development environment, and user acceptance test (UAT) environment.
 
-Describe the purpose of each environments and the components they are made of.
--->
+#### Local Development Environment:
+**Purpose:** Before sending changes to a shared environment, developers utilize this environment to implement, test, and debug code on their local computers.
+
+**Components:**
+- IDE (e.g., Visual Studio Code) for writing and debugging code.
+- Local database (e.g., SQLite or MySQL).
+- Local instances of the application’s services (e.g., backend APIs) for testing code and integration.
+- Git for version control and branching strategies.
+
+#### Cloud Development Environment (DEV):
+**Purpose:** All code modifications are merged into this shared development environment, which is housed in the cloud. It's employed to guarantee that the system operates as planned in a cloud-based setting and enables engineers to collaborate on a single configuration.
+
+**Components:**
+- Cloud provider (e.g., AWS, Azure, GCP) where the application’s services and infrastructure are deployed.
+- Continuous integration (CI) tools to automatically build and test code from various branches.
+- Shared development databases and API services for integration testing across the team.
+
+#### User Acceptance Test (UAT) Environment:
+**Purpose:** The final code version is hosted in this pre-production environment. Before going live, it is used for client testing and validation to make sure all specifications are satisfied and the system operates as intended in production.
+
+**Components:**
+- Fully deployed application infrastructure, including frontend, backend, and databases.
+- Connection to real or simulated production-level datasets.
+- Monitoring tools to observe system performance and identify any potential issues before production.
 
 ### Release strategy
 
