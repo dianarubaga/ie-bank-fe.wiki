@@ -536,8 +536,7 @@ Regular maintenance windows should be communicated to users in advance, ensuring
 
 
 #### Data Flow Level 1 DFD (Decomposing the Main Process)
-
-<img width="527" alt="Screenshot 2024-10-15 at 15 14 52" src="https://github.com/user-attachments/assets/d9fe4042-c484-4cdb-9e6f-cfa9a4f75129">
+<img width="501" alt="Screenshot 2024-10-15 at 15 15 48" src="https://github.com/user-attachments/assets/fd00607e-241e-45e5-aeba-d69842a43204">
 
 
 #### Data Flow Level 2 DFD (Explaining the processes)
