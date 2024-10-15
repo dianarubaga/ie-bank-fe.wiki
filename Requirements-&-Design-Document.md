@@ -593,8 +593,57 @@ The proposed system requires three main environments: local development environm
 
 ### Release strategy
 
-<!-- TODO: Describe how you have designed your release strategy. Include a description of the elements you need in order to deploy your code and infrastructure to each of the environments you have defined.
--->
+In order to guarantee a seamless deployment of the code and infrastructure across the three environments—local development, cloud development, and UAT environment—the release plan was created. Continuous Integration/Continuous Deployment (CI/CD) is handled via GitHub Actions, while updates and releases are managed using the GitHub Flow branching.
+
+#### Stage 1: Development
+
+A branch distinct from the main will be used to build the necessary modifications and additional features. Every time a new modification is made locally, it is pushed to the GitHub branch and committed. The code gets merged into the development branch after all feature developments are finished and all tests are successful.
+
+**Tools:**
+
+- GitHub Flow branching model: A separate branch is created for new changes/features to be committed to.
+- Local development tools: IDE (e.g., Visual Studio Code), local database (e.g., SQLite), and Git for version control.
+- Local Testing Tools: Unit tests and integration tests for frontend and backend functionality.
+
+#### Stage 2: Deploying to Development Environment (DEV)
+
+GitHub Actions is used to automatically deploy the code to the development environment when it has been committed to the development branch. Before entering the UAT environment, any problems or defects found during this phase are rectified.
+
+**Tools:**
+
+- GitHub Secrets and environment variables: To securely manage sensitive information.
+- GitHub Actions: Automatically triggers deployments to the cloud development environment after successful commits to the development branch.
+- Cloud Provider: Azure
+- Cloud-based database: PostgreSQL
+- Monitoring Tools
+
+#### Stage 3: Deploying to UAT
+
+A pull request is made to merge the modifications from the development branch into the main branch after the code has undergone extensive testing in the DEV environment. GitHub Actions automatically deploys the code to the UAT environment for last-minute testing and validation after the pull request is accepted and integrated into the main branch.
+
+**Tools:**
+
+- GitHub
+- Code Review Process
+- GitHub Actions
+- Cloud Provider: Azure
+- Cloud-based database
+
+#### Stage 4: Validation Stage
+
+End users, stakeholders, and business analysts will examine the code in the UAT environment to make sure all requirements are satisfied. Should any problems be discovered, they will be resolved and incorporated into the main branch, which will lead to another deployment to the UAT environment for additional verification.
+
+**Tools:**
+
+- Stakeholders and Business Analysts: Perform user acceptance testing (UAT) to ensure the features meet business requirements, and provide feedback or request changes if necessary.
+
+#### Stage 5 (Final Stage): Release to Production
+
+The code will be prepared for release into the production environment once all four phases have been successfully finished and authorised. The code will become live and usable when GitHub Actions initiates the final deployment.
+
+**Tools:**
+
+- GitHub Actions
 
 ## Software Quality Assurance (SQA) requirements
 
