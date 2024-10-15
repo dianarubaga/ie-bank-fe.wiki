@@ -532,13 +532,16 @@ Regular maintenance windows should be communicated to users in advance, ensuring
 ### Data flow diagram
 
 #### Data Flow Level 0 DFD (Context Diagram)
-<img width="409" alt="Screenshot 2024-10-14 at 18 03 58" src="https://github.com/user-attachments/assets/c1539322-9a50-46b6-9955-21e0d3d0e8f1">
+<img width="350" alt="Screenshot 2024-10-15 at 15 14 33" src="https://github.com/user-attachments/assets/feb59af5-6ae1-4b3f-b254-c1f6fbd5cbdf">
+
 
 #### Data Flow Level 1 DFD (Decomposing the Main Process)
-<img width="712" alt="Screenshot 2024-10-14 at 18 05 11" src="https://github.com/user-attachments/assets/24a40680-4b39-4134-9aa8-5cce174d6e9d">
+
+<img width="527" alt="Screenshot 2024-10-15 at 15 14 52" src="https://github.com/user-attachments/assets/d9fe4042-c484-4cdb-9e6f-cfa9a4f75129">
+
 
 #### Data Flow Level 2 DFD (Explaining the processes)
-<img width="657" alt="Screenshot 2024-10-14 at 18 15 40" src="https://github.com/user-attachments/assets/9e06349a-6069-430b-9e4e-53f89d0c0673">
+<img width="526" alt="Screenshot 2024-10-15 at 15 15 00" src="https://github.com/user-attachments/assets/308ad6f2-e978-4287-92fa-7d842bc3dc3e">
 
 
 <!-- TODO: Add a data flow diagram that represents the data flow of the system. -->
